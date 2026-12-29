@@ -65,6 +65,7 @@ assert.match(types, /missionFoundItems/);
 assert.match(types, /criminalItemBenefits/);
 assert.match(interlude, /recordFoundItem:/);
 assert.match(interlude, /chooseCriminalItem:/);
+assert.match(interlude, /item, missionId, status: "pending"/);
 assert.match(interlude, /item-was-already-in-inventory-at-mission-start/);
 assert.match(interlude, /item-was-not-found-during-current-mission/);
 assert.match(interlude, /status: "active" as const/);
