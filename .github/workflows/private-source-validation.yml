@@ -1,6 +1,7 @@
 name: SIGILO private-source validation
 # Validate the Livro v1.3 membrane rule resolver against the canonical private source; keep the private repository as source of truth.
 # The private branch remains canonical; this public controller contains no private book asset or source copy.
+# Each controller update revalidates the current private branch head.
 
 on:
   # Public-runner validation checks inventory, evidence and E2E without
