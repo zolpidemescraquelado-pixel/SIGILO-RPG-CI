@@ -29,8 +29,9 @@ assert.match(sheet, /academicPower: true/);
 assert.match(e2e, /Acadêmico Saber é Poder spends 2 PE and adds \+5 to an Intellect roll/);
 assert.match(e2e, /Rolar Atualidades com Saber é Poder/);
 assert.match(e2e, /getByRole\("tab", \{ name: \/Ficha\/ \}\)\.click\(\)/, "E2E must explicitly open the Ficha tab before reading PE");
-assert.match(e2e, /getByRole\("button", \{ name: "Atualidades", exact: true \}\)/, "E2E must explicitly train Atualidades for the Acadêmico test");
+assert.match(e2e, /freeSkills\.filter\(\{ hasText: "Atualidades" \}\)\.first\(\)/, "E2E must explicitly train Atualidades for the Acadêmico test");
+assert.match(e2e, /getByRole\("tab", \{ name: \/Ficha\/ \}\)\.click\(\)[\s\S]*peAfter/, "E2E must return to Ficha before reading PE after the roll");
 assert.match(e2e, /peAfter, peBefore - 2/);
 assert.match(e2e, /21-academico-saber-e-poder\.png/);
 
-console.log("Acadêmico store/UI/E2E integration contract: 18 assertions passed.");
+console.log("Acadêmico store/UI/E2E integration contract: 19 assertions passed.");
