@@ -4,11 +4,12 @@ import { readFile } from "node:fs/promises";
 const sourceRoot = new URL("../private-source/", import.meta.url);
 const read = (path) => readFile(new URL(path, sourceRoot), "utf8");
 
-const [resolver, store, contract, sheet] = await Promise.all([
+const [resolver, store, contract, sheet, e2e] = await Promise.all([
   read("src/lib/ordem/academic-power.mjs"),
   read("src/lib/ordem/store.ts"),
   read("src/lib/ordem/store-contract.ts"),
   read("src/components/sigilo/sheet.tsx"),
+  read("scripts/demo-e2e.mjs"),
 ]);
 
 assert.match(resolver, /originId !== "academico" \|\| attribute !== "int"/);
@@ -25,5 +26,9 @@ assert.match(rollSkill, /Saber é Poder, 2 PE/);
 assert.match(contract, /academicPower\?: boolean/);
 assert.match(sheet, /Saber é Poder · \+5 \(2 PE\)/);
 assert.match(sheet, /academicPower: true/);
+assert.match(e2e, /Acadêmico Saber é Poder spends 2 PE and adds \+5 to an Intellect roll/);
+assert.match(e2e, /Rolar Atualidades com Saber é Poder/);
+assert.match(e2e, /peAfter, peBefore - 2/);
+assert.match(e2e, /21-academico-saber-e-poder\.png/);
 
-console.log("Acadêmico store/UI integration contract: 12 assertions passed.");
+console.log("Acadêmico store/UI/E2E integration contract: 16 assertions passed.");
