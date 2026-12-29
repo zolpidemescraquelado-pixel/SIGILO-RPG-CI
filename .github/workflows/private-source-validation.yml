@@ -1,5 +1,5 @@
 name: SIGILO private-source validation
-# Revalidate canonical source after the latest private-branch book audit and cosmology catalog integration; keep the private repository as source of truth.
+# Revalidate canonical source after the latest private-branch book audit and cosmology catalog integration and search fix; keep the private repository as source of truth.
 # The private branch remains canonical; this public controller contains no private book asset or source copy.
 
 on:
