@@ -59,12 +59,12 @@ const criminalUnit = coverage.split("\\n").find(line => line.includes('id: "book
 assert.ok(criminalUnit?.includes('status: "VALIDADO"'), "Criminoso must be VALIDADO after successful store, persistence and E2E evidence");
 assert.ok(criminalUnit?.includes("ordem-store-interlude.test.ts") && criminalUnit.includes("ordem-persist-integration.test.mjs") && criminalUnit.includes("52575773927"), "Criminoso must retain implementation, test and CI evidence references");
 assert.ok(coverage.includes("actions/runs/52565921955"), "coverage must retain the successful E2E run as evidence");
-assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 10)"));
-assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 10.1)"));
-assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 16`));
+assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 11)"));
+assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 11.11)"));
+assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 15`));
 assert.ok(coverageTest.includes("originPowers.every(unit => unit.implementationRefs.length > 0)"));
 assert.ok(coverageTest.includes("originPowers.every(unit => unit.testRefs.length > 0)"));
-assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsValidated, 10"));
+assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsValidated, 11"));
 console.log("Acadêmico store/UI/E2E/coverage integration contract: 23 assertions passed.");
 
 
@@ -197,7 +197,8 @@ assert.match(engineerGate, /favoriteToolGearId: candidates\[0\]\.favoriteToolGea
 assert.match(engineerGate, /24-engenheiro-ferramenta-favorita\.png/);
 assert.match(engineerGate, /select\[aria-label="Ferramenta favorita"\].*value === ""/);
 const engineerUnit = coverage.split("\n").find(line => line.includes('id: "book-v13:ch1:origin-power-engenheiro"'));
-assert.ok(engineerUnit?.includes('status: "EM_ANDAMENTO"'), "Engineer must remain in progress until the dedicated E2E evidence is reviewed");
+assert.ok(engineerUnit?.includes('status: "VALIDADO"'), "Engineer must be VALIDADO after the dedicated E2E evidence passed");
+assert.ok(engineerUnit?.includes("engineer-favorite-tool.test.mjs") && engineerUnit.includes("52608406859"), "Engineer must retain unit tests and CI #71 evidence");
 console.log("Engenheiro Ferramenta Favorita UI/E2E/persistence contract: 11 assertions passed.");
 
 
