@@ -63,6 +63,7 @@ assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 9)"));
 assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 9.09)"));
 assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 17`));
 assert.ok(coverageTest.includes("originPowers.every(unit => unit.implementationRefs.length > 0)"));
+assert.ok(coverageTest.includes("originPowers.every(unit => unit.testRefs.length > 0)"));
 assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsValidated, 9"));
 console.log("Acadêmico store/UI/E2E/coverage integration contract: 23 assertions passed.");
 
