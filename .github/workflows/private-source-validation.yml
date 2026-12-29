@@ -1,6 +1,6 @@
 name: SIGILO private-source validation
-# Revalidate canonical source after Executive coverage inventory and progress documentation update.
-# Re-run latest private integration branch after making the Artist gate resilient to an already-active interlude.
+# Revalidate canonical source after synchronizing the 12/99 validated inventory and progress test expectation.
+# The private branch remains canonical; this public controller contains no private book asset or source copy.
 
 on:
   # Public-runner validation checks inventory, evidence and E2E without
