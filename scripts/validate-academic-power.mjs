@@ -4,12 +4,14 @@ import { readFile } from "node:fs/promises";
 const sourceRoot = new URL("../private-source/", import.meta.url);
 const read = (path) => readFile(new URL(path, sourceRoot), "utf8");
 
-const [resolver, store, contract, sheet, e2e] = await Promise.all([
+const [resolver, store, contract, sheet, e2e, coverage, coverageTest] = await Promise.all([
   read("src/lib/ordem/academic-power.mjs"),
   read("src/lib/ordem/store.ts"),
   read("src/lib/ordem/store-contract.ts"),
   read("src/components/sigilo/sheet.tsx"),
   read("scripts/demo-e2e.mjs"),
+  read("src/lib/ordem/book-coverage.mjs"),
+  read("scripts/book-coverage.test.mjs"),
 ]);
 
 assert.match(resolver, /originId !== "academico" \|\| attribute !== "int"/);
@@ -44,4 +46,8 @@ const evidenceCapture = academicGate.indexOf('captureSurface("21-academico-saber
 assert.ok(visibleBonusAssertion >= 0, "Acadêmico E2E must assert the visible Saber é Poder bonus");
 assert.ok(evidenceCapture > visibleBonusAssertion, "the Acadêmico evidence screenshot must be captured after the visible bonus roll");
 
-console.log("Acadêmico store/UI/E2E integration contract: 19 assertions passed.");
+assert.match(coverage, /id: "book-v13:ch1:origin-power-academico"[\\s\\S]*?status: "VALIDADO"/, "Acadêmico must be marked VALIDADO only after successful E2E evidence");
+assert.match(coverage, /actions\\/runs\\/52565921955/, "coverage must retain the successful E2E run as evidence");
+assert.match(coverageTest, /assert\\.equal\\(summary\\.validatedUnits, 8\\)/);
+assert.match(coverageTest, /assert\\.equal\\(summary\\.validatedPercent, 8\\.08\\)/);
+console.log("Acadêmico store/UI/E2E/coverage integration contract: 23 assertions passed.");
