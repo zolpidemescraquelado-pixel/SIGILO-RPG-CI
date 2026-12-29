@@ -171,3 +171,24 @@ console.log("Cinerária first-circle ritual source contract: 1 assertion passed.
 console.log("Blood first-circle ritual source and test contract: 9 assertions passed.");
 console.log("Cultista first-circle ritual catalog contract: 7 assertions passed.");
 
+const engineerGate = e2e.slice(
+  e2e.indexOf('await gate("Engineer Favorite Tool reduces only one non-weapon gear category and persists"'),
+  e2e.indexOf('await gate("manual dice roll produces a visible result"'),
+);
+assert.notEqual(engineerGate.length, 0, "Engineer Favorite Tool E2E gate must exist");
+assert.match(types, /favoriteToolGearId\?: string/);
+assert.match(sheet, /Ferramenta favorita/);
+assert.match(sheet, /effectiveGearCategory\(g\.category, agent\.originId === "engenheiro" && agent\.favoriteToolGearId === g\.id\)/);
+assert.match(sheet, /aria-label={`Categoria do item/);
+assert.match(engineerGate, /Ferramenta de Campo · categoria II/);
+assert.match(engineerGate, /\[\["Ferramenta de Campo", "1"\], \["Kit de Reparo", "2"\]\]/);
+assert.match(engineerGate, /favoriteOptions\.every\(\(label\) => !\/Faca\//);
+assert.match(engineerGate, /favoriteToolGearId, "favorite selection must persist after reload"/);
+assert.match(engineerGate, /favoriteToolGearId: candidates\[0\]\.favoriteToolGearId/);
+assert.match(engineerGate, /24-engenheiro-ferramenta-favorita\.png/);
+assert.match(engineerGate, /select\[aria-label="Ferramenta favorita"\].*value === ""/);
+const engineerUnit = coverage.split("\\n").find(line => line.includes('id: "book-v13:ch1:origin-power-engenheiro"'));
+assert.ok(engineerUnit?.includes('status: "EM_ANDAMENTO"'), "Engineer must remain in progress until the dedicated E2E evidence is reviewed");
+console.log("Engenheiro Ferramenta Favorita UI/E2E/persistence contract: 11 assertions passed.");
+
+
