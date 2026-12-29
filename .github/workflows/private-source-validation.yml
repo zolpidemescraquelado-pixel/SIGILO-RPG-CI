@@ -1,5 +1,5 @@
 name: SIGILO private-source validation
-# Revalidate canonical source after synchronizing the 12/99 validated inventory and progress test expectation.
+# Revalidate canonical source after synchronizing the 12/99 validated inventory, progress test and cross-repository contract.
 # The private branch remains canonical; this public controller contains no private book asset or source copy.
 
 on:
