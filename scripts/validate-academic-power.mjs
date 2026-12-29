@@ -26,4 +26,4 @@ assert.match(contract, /academicPower\?: boolean/);
 assert.match(sheet, /Saber é Poder · \+5 \(2 PE\)/);
 assert.match(sheet, /academicPower: true/);
 
-console.log("Acadêmico store/UI integration contract: 9 assertions passed.");
+console.log("Acadêmico store/UI integration contract: 12 assertions passed.");
