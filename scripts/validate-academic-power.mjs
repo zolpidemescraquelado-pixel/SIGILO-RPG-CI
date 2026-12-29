@@ -176,6 +176,7 @@ const engineerGate = e2e.slice(
   e2e.indexOf('await gate("manual dice roll produces a visible result"'),
 );
 assert.notEqual(engineerGate.length, 0, "Engineer Favorite Tool E2E gate must exist");
+assert.match(engineerGate, /Aumentar " \+ attribute/, "Engineer E2E must distribute initial attribute points before advancing the wizard");
 assert.match(types, /favoriteToolGearId\?: string/);
 assert.match(sheet, /Ferramenta favorita/);
 assert.match(sheet, /effectiveGearCategory\(g\.category, agent\.originId === "engenheiro" && agent\.favoriteToolGearId === g\.id\)/);
