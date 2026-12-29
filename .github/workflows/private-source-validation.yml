@@ -54,6 +54,10 @@ jobs:
         working-directory: private-source
         run: node --test scripts/academic-power.test.mjs scripts/book-coverage.test.mjs scripts/book-integration-progress.test.mjs
 
+      - name: Validate Acadêmico store and UI integration contract
+        working-directory: private-source
+        run: node ../scripts/validate-academic-power.mjs
+
       - name: Run Ordem rules, persistence and store regression suite
         working-directory: private-source
         run: npm run test:ordem
