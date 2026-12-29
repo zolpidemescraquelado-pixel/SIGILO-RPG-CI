@@ -134,6 +134,7 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/21-academico-saber-e-poder.png
             ${{ runner.temp }}/sigilo-demo-visual-review/18-criminoso-o-crime-compensa-escolha.png
             ${{ runner.temp }}/sigilo-demo-visual-review/19-criminoso-o-crime-compensa-proxima-missao.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/22-cultista-tracos-do-outro-lado.png
           if-no-files-found: error
           retention-days: 3
 
