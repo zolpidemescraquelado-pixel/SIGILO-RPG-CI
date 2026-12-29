@@ -65,7 +65,7 @@ assert.match(e2e, /Criminoso O Crime Compensa transfers one found item to the ne
 assert.match(e2e, /Marcar como encontrado/);
 assert.match(e2e, /Escolher para próxima missão/);
 assert.match(e2e, /Relíquia Recuperada/);
-assert.match(e2e, /19-criminoso-o-crime-compensa-proxima-missao\\.png/);
+assert.ok(e2e.includes("19-criminoso-o-crime-compensa-proxima-missao.png"));
 const criminalGate = e2e.slice(
   e2e.indexOf('await gate("Criminoso O Crime Compensa transfers one found item to the next mission"'),
   e2e.indexOf('await gate("Policial Patrulha'),
