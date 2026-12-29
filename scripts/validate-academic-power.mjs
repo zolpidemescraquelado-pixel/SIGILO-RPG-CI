@@ -50,4 +50,5 @@ assert.match(coverage, /id: "book-v13:ch1:origin-power-academico"[\\s\\S]*?statu
 assert.match(coverage, /actions\\/runs\\/52565921955/, "coverage must retain the successful E2E run as evidence");
 assert.match(coverageTest, /assert\\.equal\\(summary\\.validatedUnits, 8\\)/);
 assert.match(coverageTest, /assert\\.equal\\(summary\\.validatedPercent, 8\\.08\\)/);
+assert.match(coverageTest, /originPowers\\.filter\\(unit => unit\\.status === "EM_ANDAMENTO"\\)\\.length, 18/);
 console.log("Acadêmico store/UI/E2E/coverage integration contract: 23 assertions passed.");
