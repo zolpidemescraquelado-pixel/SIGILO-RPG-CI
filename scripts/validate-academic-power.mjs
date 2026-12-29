@@ -135,7 +135,7 @@ assert.match(cultistTests, /elemental prerequisites/);
 assert.match(cultistTests, /one existing Knowledge power satisfies the one-power prerequisite/);
 assert.match(cultistTests, /half normal class Sanity/);
 assert.match(e2e, /Cultista Arrependido/);
-assert.match(e2e, /getByRole\("region", \{ name: "Escolha um poder paranormal" \}\)\.locator\("select"\)/, "Cultista E2E must scope the power select to its wizard region");
+assert.match(e2e, /getByRole\("region", \{ name: "Escolha um poder paranormal" \}\)\.getByLabel\("Poder paranormal"\)/, "Cultista E2E must target the accessible power label, not an ambiguous select");
 assert.match(e2e, /powerSelect\.inputValue\(\), "aprender-ritual"/, "Cultista E2E must assert the selected Learn Ritual native select value");
 assert.ok(e2e.indexOf("Cultist agent must be stored in the persisted app state") < e2e.indexOf("const readPowerCard"), "Cultista E2E must inspect persisted power before asserting sheet rendering");
 assert.match(e2e, /Cultist Resistir a Elemento persists and displays resistance with matching affinity/);
