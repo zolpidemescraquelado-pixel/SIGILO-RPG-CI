@@ -60,6 +60,23 @@ assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 8.08)"))
 assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 18`));
 console.log("Acadêmico store/UI/E2E/coverage integration contract: 23 assertions passed.");
 
+
+assert.match(e2e, /Criminoso O Crime Compensa transfers one found item to the next mission/);
+assert.match(e2e, /Marcar como encontrado/);
+assert.match(e2e, /Escolher para próxima missão/);
+assert.match(e2e, /Relíquia Recuperada/);
+assert.match(e2e, /19-criminoso-o-crime-compensa-proxima-missao\\.png/);
+const criminalGate = e2e.slice(
+  e2e.indexOf('await gate("Criminoso O Crime Compensa transfers one found item to the next mission"'),
+  e2e.indexOf('await gate("Policial Patrulha'),
+);
+assert.notEqual(criminalGate.length, 0, "Criminoso E2E gate must exist");
+assert.ok(criminalGate.indexOf('Marcar como encontrado') >= 0, "Criminoso E2E must record an item found during the mission");
+assert.ok(criminalGate.indexOf('Escolher para próxima missão') > criminalGate.indexOf('Marcar como encontrado'), "Criminoso E2E must select the found item after recording it");
+assert.ok(criminalGate.indexOf('Relíquia Recuperada') >= 0, "Criminoso E2E must identify the transferred item");
+assert.ok(criminalGate.indexOf('19-criminoso-o-crime-compensa-proxima-missao.png') > criminalGate.indexOf('Iniciar missão'), "Criminoso E2E evidence must be captured in the following mission");
+console.log("Criminoso UI/E2E/evidence integration contract: 9 assertions passed.");
+
 assert.match(types, /missionInventorySnapshot/);
 assert.match(types, /missionFoundItems/);
 assert.match(types, /criminalItemBenefits/);
