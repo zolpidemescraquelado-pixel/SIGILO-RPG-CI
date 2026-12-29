@@ -137,6 +137,7 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/19-criminoso-o-crime-compensa-proxima-missao.png
             ${{ runner.temp }}/sigilo-demo-visual-review/22-cultista-tracos-do-outro-lado.png
             ${{ runner.temp }}/sigilo-demo-visual-review/23-cultista-resistir-elemento.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/24-engenheiro-ferramenta-favorita.png
           if-no-files-found: error
           retention-days: 3
 
