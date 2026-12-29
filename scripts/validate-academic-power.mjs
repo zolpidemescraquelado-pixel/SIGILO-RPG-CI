@@ -34,6 +34,14 @@ assert.match(e2e, /freeSkills\.filter\(\{ hasText: "Atualidades" \}\)\.first\(\)
 assert.match(e2e, /getByRole\("tab", \{ name: \/Ficha\/ \}\)\.click\(\)[\s\S]*peAfter/, "E2E must return to Ficha before reading PE after the roll");
 assert.match(e2e, /peAfter, peBefore - 2/);
 assert.match(e2e, /21-academico-saber-e-poder\.png/);
-assert.match(e2e, /Saber é Poder[\s\S]*captureSurface\("21-academico-saber-e-poder\\.png"/, "the Acadêmico evidence screenshot must be captured after the visible bonus roll");
+const academicGate = e2e.slice(
+  e2e.indexOf('await gate("Acadêmico Saber é Poder spends 2 PE and adds +5 to an Intellect roll"'),
+  e2e.indexOf('await gate("manual dice roll produces a visible result"'),
+);
+assert.notEqual(academicGate.length, 0, "Acadêmico E2E gate must exist");
+const visibleBonusAssertion = academicGate.indexOf('assert.match(await result.innerText(), /Saber é Poder/');
+const evidenceCapture = academicGate.indexOf('captureSurface("21-academico-saber-e-poder.png"');
+assert.ok(visibleBonusAssertion >= 0, "Acadêmico E2E must assert the visible Saber é Poder bonus");
+assert.ok(evidenceCapture > visibleBonusAssertion, "the Acadêmico evidence screenshot must be captured after the visible bonus roll");
 
 console.log("Acadêmico store/UI/E2E integration contract: 19 assertions passed.");
