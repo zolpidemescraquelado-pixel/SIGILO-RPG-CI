@@ -46,10 +46,8 @@ const evidenceCapture = academicGate.indexOf('captureSurface("21-academico-saber
 assert.ok(visibleBonusAssertion >= 0, "Acadêmico E2E must assert the visible Saber é Poder bonus");
 assert.ok(evidenceCapture > visibleBonusAssertion, "the Acadêmico evidence screenshot must be captured after the visible bonus roll");
 
-const academicUnitStart = coverage.indexOf('id: "book-v13:ch1:origin-power-academico"');
-const academicUnitEnd = coverage.indexOf("\n  }),", academicUnitStart);
-const academicUnit = coverage.slice(academicUnitStart, academicUnitEnd);
-assert.ok(academicUnitStart >= 0 && academicUnitEnd > academicUnitStart, "Acadêmico inventory unit must exist");
+const academicUnit = coverage.split("\n").find(line => line.includes('id: "book-v13:ch1:origin-power-academico"'));
+assert.ok(academicUnit, "Acadêmico inventory unit must exist");
 assert.ok(academicUnit.includes('status: "VALIDADO"'), "Acadêmico must be marked VALIDADO only after successful E2E evidence");
 assert.ok(coverage.includes("actions/runs/52565921955"), "coverage must retain the successful E2E run as evidence");
 assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 8)"));
