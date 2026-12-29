@@ -187,7 +187,7 @@ assert.match(engineerGate, /favoriteToolGearId, "favorite selection must persist
 assert.match(engineerGate, /favoriteToolGearId: candidates\[0\]\.favoriteToolGearId/);
 assert.match(engineerGate, /24-engenheiro-ferramenta-favorita\.png/);
 assert.match(engineerGate, /select\[aria-label="Ferramenta favorita"\].*value === ""/);
-const engineerUnit = coverage.split("\\n").find(line => line.includes('id: "book-v13:ch1:origin-power-engenheiro"'));
+const engineerUnit = coverage.split("\n").find(line => line.includes('id: "book-v13:ch1:origin-power-engenheiro"'));
 assert.ok(engineerUnit?.includes('status: "EM_ANDAMENTO"'), "Engineer must remain in progress until the dedicated E2E evidence is reviewed");
 console.log("Engenheiro Ferramenta Favorita UI/E2E/persistence contract: 11 assertions passed.");
 
