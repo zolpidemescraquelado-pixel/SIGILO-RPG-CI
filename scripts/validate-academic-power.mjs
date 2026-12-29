@@ -140,7 +140,7 @@ assert.match(e2e, /powerSelect\.inputValue\(\), "aprender-ritual"/, "Cultista E2
 assert.ok(e2e.indexOf("Cultist agent must be stored in the persisted app state") < e2e.indexOf("const readPowerCard"), "Cultista E2E must inspect persisted power before asserting sheet rendering");
 assert.match(e2e, /Cultist Resistir a Elemento persists and displays resistance with matching affinity/);
 assert.match(e2e, /elementalResistances/);
-assert.match(e2e, /23-cultista-resistir-elemento\\.png/);
+assert.match(e2e, /23-cultista-resistir-elemento\.png/);
 assert.match(e2e, /input\.value === "Aprender Ritual"/, "Cultista E2E must locate Learn Ritual by its controlled input value, not inner text");
 assert.match(e2e, /await page\.waitForFunction\(\(\) => \[\.\.\.document\.querySelectorAll\("\.sigilo-ability-card"\)\]/, "Cultista E2E must wait for the rendered ability input value before checking the ficha");
 assert.ok(e2e.includes(String.raw`const freeTarget = Number(statusText.match(/\/(\d+)/)?.[1] ?? 0);`), "Cultista E2E must parse the free-skill target with a valid regular expression");
