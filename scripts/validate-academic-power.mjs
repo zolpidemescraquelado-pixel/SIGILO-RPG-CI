@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 const sourceRoot = new URL("../private-source/", import.meta.url);
 const read = (path) => readFile(new URL(path, sourceRoot), "utf8");
 
-const [resolver, store, contract, sheet, e2e, coverage, coverageTest, interlude, types, persisted, storeTests, persistenceTests] = await Promise.all([
+const [resolver, store, contract, sheet, e2e, coverage, coverageTest, progressTest, interlude, types, persisted, storeTests, persistenceTests] = await Promise.all([
   read("src/lib/ordem/academic-power.mjs"),
   read("src/lib/ordem/store.ts"),
   read("src/lib/ordem/store-contract.ts"),
@@ -12,6 +12,7 @@ const [resolver, store, contract, sheet, e2e, coverage, coverageTest, interlude,
   read("scripts/demo-e2e.mjs"),
   read("src/lib/ordem/book-coverage.mjs"),
   read("scripts/book-coverage.test.mjs"),
+  read("scripts/book-integration-progress.test.mjs"),
   read("src/lib/ordem/store-interlude.ts"),
   read("src/lib/ordem/types.ts"),
   read("src/lib/ordem/persisted-state.mjs"),
@@ -61,6 +62,8 @@ assert.ok(coverage.includes("actions/runs/52565921955"), "coverage must retain t
 assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 9)"));
 assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 9.09)"));
 assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 17`));
+assert.ok(coverageTest.includes("originPowers.every(unit => unit.implementationRefs.length > 0)"));
+assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsValidated, 9"));
 console.log("Acadêmico store/UI/E2E/coverage integration contract: 23 assertions passed.");
 
 
