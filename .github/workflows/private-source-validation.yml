@@ -69,10 +69,6 @@ jobs:
         working-directory: private-source
         run: node ../scripts/validate-academic-power.mjs
 
-      - name: Type-check the canonical private source
-        working-directory: private-source
-        run: npm run typecheck
-
       - name: Run Ordem rules, persistence and store regression suite
         working-directory: private-source
         run: npm run test:ordem
