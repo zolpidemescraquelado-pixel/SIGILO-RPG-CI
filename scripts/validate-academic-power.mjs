@@ -60,7 +60,7 @@ assert.ok(criminalUnit?.includes("ordem-store-interlude.test.ts") && criminalUni
 assert.ok(coverage.includes("actions/runs/52565921955"), "coverage must retain the successful E2E run as evidence");
 assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 9)"));
 assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 9.09)"));
-assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 18`));
+assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 17`));
 console.log("Acadêmico store/UI/E2E/coverage integration contract: 23 assertions passed.");
 
 
