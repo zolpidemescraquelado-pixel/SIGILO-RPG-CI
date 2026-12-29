@@ -121,6 +121,9 @@ const [cultistCatalog, cultistWizard, cultistTests, ritualData, ritualSheet, rit
   read("src/lib/ordem/paranormal-powers.mjs"),
   read("src/components/sigilo/wizard.tsx"),
   read("scripts/paranormal-powers.test.mjs"),
+  read("src/lib/ordem/data.ts"),
+  read("src/components/sigilo/sheet.tsx"),
+  read("scripts/ritual-shortcuts.test.mjs"),
 ]);
 assert.match(cultistCatalog, /export const PARANORMAL_POWERS/);
 assert.match(cultistCatalog, /requiredCount/);
