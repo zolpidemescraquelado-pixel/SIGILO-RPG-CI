@@ -18,6 +18,9 @@ const [resolver, store, contract, sheet, e2e, coverage, coverageTest, progressTe
   read("src/lib/ordem/persisted-state.mjs"),
   read("scripts/ordem-store-interlude.test.ts"),
   read("scripts/ordem-persisted-state.test.mjs"),
+  read("src/lib/ordem/data.ts"),
+  read("src/components/sigilo/sheet.tsx"),
+  read("scripts/ritual-shortcuts.test.mjs"),
 ]);
 
 assert.match(resolver, /originId !== "academico" \|\| attribute !== "int"/);
