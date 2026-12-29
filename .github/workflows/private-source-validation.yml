@@ -3,7 +3,7 @@ name: SIGILO private-source validation
 on:
   # Public-runner validation checks inventory, evidence and E2E without
   # consuming the private repository's exhausted Actions minutes.
-  # Re-run after canonical inventory test expectations were synchronized.
+  # Scheduled and controller-push runs re-check the latest private integration branch, including E2E fixes.
   schedule:
     - cron: "17 * * * *"
   push:
