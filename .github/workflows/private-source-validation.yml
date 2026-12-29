@@ -1,4 +1,5 @@
 name: SIGILO private-source validation
+# Re-run latest private integration branch after making the Artist gate resilient to an already-active interlude.
 
 on:
   # Public-runner validation checks inventory, evidence and E2E without
