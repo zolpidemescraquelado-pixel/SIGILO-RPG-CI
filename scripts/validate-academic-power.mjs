@@ -47,8 +47,8 @@ assert.ok(visibleBonusAssertion >= 0, "Acadêmico E2E must assert the visible Sa
 assert.ok(evidenceCapture > visibleBonusAssertion, "the Acadêmico evidence screenshot must be captured after the visible bonus roll");
 
 assert.match(coverage, /id: "book-v13:ch1:origin-power-academico"[\\s\\S]*?status: "VALIDADO"/, "Acadêmico must be marked VALIDADO only after successful E2E evidence");
-assert.match(coverage, /actions\\/runs\\/52565921955/, "coverage must retain the successful E2E run as evidence");
-assert.match(coverageTest, /assert\\.equal\\(summary\\.validatedUnits, 8\\)/);
-assert.match(coverageTest, /assert\\.equal\\(summary\\.validatedPercent, 8\\.08\\)/);
-assert.match(coverageTest, /originPowers\\.filter\\(unit => unit\\.status === "EM_ANDAMENTO"\\)\\.length, 18/);
+assert.ok(coverage.includes("actions/runs/52565921955"), "coverage must retain the successful E2E run as evidence");
+assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 8)"));
+assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 8.08)"));
+assert.ok(coverageTest.includes("EM_ANDAMENTO").includes ? false : coverageTest.includes("originPowers.filter(unit => unit.status === \"EM_ANDAMENTO\").length, 18"));
 console.log("Acadêmico store/UI/E2E/coverage integration contract: 23 assertions passed.");
