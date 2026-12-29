@@ -52,7 +52,7 @@ jobs:
 
       - name: Validate book inventory and integration progress
         working-directory: private-source
-        run: node --test scripts/book-coverage.test.mjs scripts/book-integration-progress.test.mjs
+        run: node --test scripts/academic-power.test.mjs scripts/book-coverage.test.mjs scripts/book-integration-progress.test.mjs
 
       - name: Run Ordem rules, persistence and store regression suite
         working-directory: private-source
