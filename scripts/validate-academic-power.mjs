@@ -171,6 +171,11 @@ console.log("Cinerária first-circle ritual source contract: 1 assertion passed.
 console.log("Blood first-circle ritual source and test contract: 9 assertions passed.");
 console.log("Cultista first-circle ritual catalog contract: 7 assertions passed.");
 
+const amnesicGate = e2e.slice(
+  e2e.indexOf('await gate("Amnesic Vislumbres is once per session and persists after reload"'),
+  e2e.indexOf('await gate("', e2e.indexOf('await gate("Amnesic Vislumbres is once per session and persists after reload"') + 20),
+);
+assert.match(amnesicGate, /sigilo-wizard-subpanel/, "Amnésico must retain manual origin-skill selection");
 const engineerGate = e2e.slice(
   e2e.indexOf('await gate("Engineer Favorite Tool reduces only one non-weapon gear category and persists"'),
   e2e.indexOf('await gate("manual dice roll produces a visible result"'),
