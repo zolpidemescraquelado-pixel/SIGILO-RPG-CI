@@ -113,3 +113,20 @@ assert.match(storeTests, /Criminoso can register only newly acquired inventory i
 assert.match(storeTests, /item enters inventory at the next mission/);
 assert.match(persistenceTests, /v13 migration preserves validated mission-found items and Criminal benefits/);
 console.log("Criminoso O Crime Compensa store/UI/persistence contract: 20 assertions passed.");
+
+const [cultistCatalog, cultistWizard, cultistTests] = await Promise.all([
+  read("src/lib/ordem/paranormal-powers.mjs"),
+  read("src/components/sigilo/wizard.tsx"),
+  read("scripts/paranormal-powers.test.mjs"),
+]);
+assert.match(cultistCatalog, /export const PARANORMAL_POWERS/);
+assert.match(cultistCatalog, /requiredCount/);
+assert.match(cultistCatalog, /getEligibleParanormalPowers/);
+assert.match(cultistCatalog, /initialCultistSanity/);
+assert.match(cultistWizard, /getEligibleParanormalPowers/);
+assert.match(cultistWizard, /Escolha um poder paranormal/);
+assert.match(cultistWizard, /initialCultistSanity\(agent\.san\)/);
+assert.match(cultistWizard, /originId === "cultista" && !selectedParanormalPower/);
+assert.match(cultistTests, /elemental prerequisites/);
+assert.match(cultistTests, /half normal class Sanity/);
+console.log("Cultista Arrependido catalog/creation/sanity contract: 10 assertions passed.");
