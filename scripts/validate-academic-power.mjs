@@ -128,5 +128,6 @@ assert.match(cultistWizard, /Escolha um poder paranormal/);
 assert.match(cultistWizard, /initialCultistSanity\(agent\.san\)/);
 assert.match(cultistWizard, /originId === "cultista" && !selectedParanormalPower/);
 assert.match(cultistTests, /elemental prerequisites/);
+assert.match(cultistTests, /one existing Knowledge power satisfies the one-power prerequisite/);
 assert.match(cultistTests, /half normal class Sanity/);
 console.log("Cultista Arrependido catalog/creation/sanity contract: 10 assertions passed.");
