@@ -1,0 +1,64 @@
+name: SIGILO private-source validation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sigilo-private-source-validation
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate private source on public runner
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out public CI controller
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Verify read-only source token is configured
+        env:
+          SOURCE_TOKEN: ${{ secrets.SIGILO_SOURCE_READ_TOKEN }}
+        run: |
+          if [ -z "$SOURCE_TOKEN" ]; then
+            echo "::error::Configure SIGILO_SOURCE_READ_TOKEN as a repository Actions secret. Use a fine-grained token with Contents: read for the private SIGILO-RPG repository only."
+            exit 1
+          fi
+
+      - name: Check out the private canonical source
+        uses: actions/checkout@v4
+        with:
+          repository: zolpidemescraquelado-pixel/SIGILO-RPG
+          ref: full-app/book-integration
+          path: private-source
+          token: ${{ secrets.SIGILO_SOURCE_READ_TOKEN }}
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22.16.0"
+
+      - name: Install locked dependencies
+        working-directory: private-source
+        run: npm ci --no-audit --no-fund
+
+      - name: Validate book inventory and integration progress
+        working-directory: private-source
+        run: node --test scripts/book-coverage.test.mjs scripts/book-integration-progress.test.mjs
+
+      - name: Run Ordem rules, persistence and store regression suite
+        working-directory: private-source
+        run: npm run test:ordem
+
+      - name: Confirm canonical source revision
+        working-directory: private-source
+        run: |
+          echo "Validated private source commit: $(git rev-parse HEAD)"
+          echo "Branch: full-app/book-integration"
