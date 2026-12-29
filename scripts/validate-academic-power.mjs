@@ -75,6 +75,11 @@ assert.ok(criminalGate.indexOf('Marcar como encontrado') >= 0, "Criminoso E2E mu
 assert.ok(criminalGate.indexOf('Escolher para próxima missão') > criminalGate.indexOf('Marcar como encontrado'), "Criminoso E2E must select the found item after recording it");
 assert.ok(criminalGate.indexOf('Relíquia Recuperada') >= 0, "Criminoso E2E must identify the transferred item");
 assert.ok(criminalGate.indexOf('19-criminoso-o-crime-compensa-proxima-missao.png') > criminalGate.indexOf('Iniciar missão'), "Criminoso E2E evidence must be captured in the following mission");
+const policeGate = e2e.slice(e2e.indexOf('await gate("Policial Patrulha adds +2 to the visible derived Defense"'), e2e.indexOf('await gate("Desgarrado Calejado'));
+assert.ok(policeGate.indexOf('getByRole("tab", { name: /Ficha/ }).click()') > policeGate.indexOf('hasText: "Davi"'), "Policial E2E must open Ficha before asserting derived Defense");
+const wandererGate = e2e.slice(e2e.indexOf('await gate("Desgarrado Calejado is visible in the created agent\'s maximum HP"'), e2e.indexOf('await gate("Acadêmico Saber é Poder'));
+assert.ok(wandererGate.indexOf('getByRole("tab", { name: /Ficha/ }).click()') > wandererGate.indexOf('hasText: "Rui"'), "Desgarrado E2E must open Ficha before asserting vital resources");
+console.log("Policial/Desgarrado E2E tab-navigation contract: 2 assertions passed.");
 console.log("Criminoso UI/E2E/evidence integration contract: 9 assertions passed.");
 
 assert.match(types, /missionInventorySnapshot/);
