@@ -72,6 +72,10 @@ jobs:
         working-directory: private-source
         run: npm run test:ordem
 
+      - name: Typecheck canonical TypeScript source
+        working-directory: private-source
+        run: npm run typecheck
+
       - name: Download and verify private Livro v1.3 for the demo build
         env:
           SOURCE_TOKEN: ${{ secrets.SIGILO_SOURCE_READ_TOKEN }}
