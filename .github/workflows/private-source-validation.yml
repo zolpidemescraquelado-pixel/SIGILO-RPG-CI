@@ -1,4 +1,5 @@
 name: SIGILO private-source validation
+# Revalidate canonical source after Executive coverage inventory and progress documentation update.
 # Re-run latest private integration branch after making the Artist gate resilient to an already-active interlude.
 
 on:
