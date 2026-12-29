@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 const sourceRoot = new URL("../private-source/", import.meta.url);
 const read = (path) => readFile(new URL(path, sourceRoot), "utf8");
 
-const [resolver, store, contract, sheet, e2e, coverage, coverageTest] = await Promise.all([
+const [resolver, store, contract, sheet, e2e, coverage, coverageTest, interlude, types, persisted, storeTests, persistenceTests] = await Promise.all([
   read("src/lib/ordem/academic-power.mjs"),
   read("src/lib/ordem/store.ts"),
   read("src/lib/ordem/store-contract.ts"),
@@ -12,6 +12,11 @@ const [resolver, store, contract, sheet, e2e, coverage, coverageTest] = await Pr
   read("scripts/demo-e2e.mjs"),
   read("src/lib/ordem/book-coverage.mjs"),
   read("scripts/book-coverage.test.mjs"),
+  read("src/lib/ordem/store-interlude.ts"),
+  read("src/lib/ordem/types.ts"),
+  read("src/lib/ordem/persisted-state.mjs"),
+  read("scripts/ordem-store-interlude.test.ts"),
+  read("scripts/ordem-persisted-state.test.mjs"),
 ]);
 
 assert.match(resolver, /originId !== "academico" \|\| attribute !== "int"/);
@@ -54,3 +59,27 @@ assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 8)"));
 assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 8.08)"));
 assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 18`));
 console.log("Acadêmico store/UI/E2E/coverage integration contract: 23 assertions passed.");
+
+assert.match(types, /missionInventorySnapshot/);
+assert.match(types, /missionFoundItems/);
+assert.match(types, /criminalItemBenefits/);
+assert.match(interlude, /recordFoundItem:/);
+assert.match(interlude, /chooseCriminalItem:/);
+assert.match(interlude, /item-was-already-in-inventory-at-mission-start/);
+assert.match(interlude, /item-was-not-found-during-current-mission/);
+assert.match(interlude, /status: "active" as const/);
+assert.match(interlude, /benefit\.item as import\("\.\/types"\)\.Weapon/);
+assert.match(interlude, /benefit\.item as import\("\.\/types"\)\.Gear/);
+assert.match(sheet, /O Crime Compensa · Livro v1\.3, p\. 18/);
+assert.match(sheet, /Marcar como encontrado/);
+assert.match(sheet, /Escolher para próxima missão/);
+assert.match(sheet, /O CRIME COMPENSA · ISENTO/);
+assert.match(sheet, /isento do limite por patente nesta missão/);
+assert.match(sheet, /d\.loadUsed/);
+assert.match(persisted, /SIGILO_PERSIST_VERSION = 13/);
+assert.match(persisted, /missionInventorySnapshot:/);
+assert.match(persisted, /criminalItemBenefits:/);
+assert.match(storeTests, /Criminoso can register only newly acquired inventory items/);
+assert.match(storeTests, /item enters inventory at the next mission/);
+assert.match(persistenceTests, /v13 migration preserves validated mission-found items and Criminal benefits/);
+console.log("Criminoso O Crime Compensa store/UI/persistence contract: 20 assertions passed.");
