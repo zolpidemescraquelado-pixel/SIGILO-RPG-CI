@@ -137,7 +137,8 @@ assert.ok(e2e.indexOf("Cultist agent must be stored in the persisted app state")
 assert.match(e2e, /input\.value === "Percepção Paranormal"/, "Cultista E2E must locate the power by its controlled input value, not inner text");
 assert.match(e2e, /await page\.waitForFunction\(\(\) => \[\.\.\.document\.querySelectorAll\("\.sigilo-ability-card"\)\]/, "Cultista E2E must wait for the rendered ability input value before checking the ficha");
 assert.ok(e2e.includes(String.raw`const freeTarget = Number(statusText.match(/\/(\d+)/)?.[1] ?? 0);`), "Cultista E2E must parse the free-skill target with a valid regular expression");
-console.log("Cultista Arrependido catalog/creation/sanity contract: 12 assertions passed.");\n
+console.log("Cultista Arrependido catalog/creation/sanity contract: 12 assertions passed.");
+
 assert.match(ritualData, /name: "Cicatrização", element: "morte"/);
 assert.match(ritualData, /name: "Coincidência Forçada", element: "energia"/);
 assert.match(ritualData, /name: "Embaralhar", element: "energia"/);

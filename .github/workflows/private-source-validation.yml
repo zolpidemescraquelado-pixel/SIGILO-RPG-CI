@@ -10,7 +10,8 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/private-source-validation.yml"
-      - "scripts/validate-academic-power.mjs"\n      - "scripts/ritual-shortcuts.test.mjs"
+      - "scripts/validate-academic-power.mjs"
+      - "scripts/ritual-shortcuts.test.mjs"
   workflow_dispatch:
 
 permissions:
