@@ -132,5 +132,6 @@ assert.match(cultistTests, /one existing Knowledge power satisfies the one-power
 assert.match(cultistTests, /half normal class Sanity/);
 assert.match(e2e, /Cultista Arrependido/);
 assert.match(e2e, /getByRole\("region", \{ name: "Escolha um poder paranormal" \}\)\.locator\("select"\)/, "Cultista E2E must scope the power select to its wizard region");
+assert.match(e2e, /powerSelect\.inputValue\(\), "percepcao-paranormal"/, "Cultista E2E must assert the selected native select value instead of option visibility");
 assert.ok(e2e.includes(String.raw`const freeTarget = Number(statusText.match(/\/(\d+)/)?.[1] ?? 0);`), "Cultista E2E must parse the free-skill target with a valid regular expression");
 console.log("Cultista Arrependido catalog/creation/sanity contract: 12 assertions passed.");
