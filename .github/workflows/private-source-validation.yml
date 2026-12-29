@@ -1,7 +1,7 @@
 name: SIGILO private-source validation
 
 on:
-  # Public-runner polling keeps private-source validation automatic without
+  # Public-runner validation checks inventory, evidence and E2E without
   # consuming the private repository's exhausted Actions minutes.
   schedule:
     - cron: "17 * * * *"
