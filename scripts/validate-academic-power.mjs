@@ -152,5 +152,16 @@ assert.match(ritualFactory, /name: "Embaralhar",[^]*?element: "energia",[^]*?tr�
 assert.match(ritualSheet, /range: "Consultar livro", duration: "Consultar livro"/);
 assert.ok(ritualTest.includes("official ${element} ritual list must match Livro v1.3 p. 122"), "ritual test must assert the official per-element list");
 assert.match(ritualTest, /entries\.length, 29/);
+
+assert.match(ritualData, /name: "Arma Atroz", element: "sangue"[^]*?\+2 em testes de ataque[^]*?multiplicador de crítico/);
+assert.match(ritualData, /name: "Armadura de Sangue", element: "sangue"[^]*?\+5 na Defesa[^]*?resistência 10/);
+assert.match(ritualData, /name: "Corpo Adaptado", element: "sangue"[^]*?calor e frio extremos[^]*?respirar na água/);
+assert.match(ritualData, /name: "Distorcer Aparência", element: "sangue"[^]*?\+10 em Enganação[^]*?seres escolhidos/);
+assert.match(ritualData, /name: "Fortalecimento Sensorial", element: "sangue"[^]*?Investigação, Luta, Percepção e Pontaria[^]*?surpreendido e desprevenido/);
+assert.match(ritualData, /name: "Ódio Incontrolável", element: "sangue"[^]*?resistência 5[^]*?ataque corpo a corpo adicional[^]*?metade do dano/);
+assert.equal((ritualData.match(/Consulte a descrição oficial/g) || []).length, 1, "only Cinerária should remain without a full first-circle description");
+assert.match(ritualTest, /entries\.length, 29/);
+assert.match(ritualTest, /entries\.filter\(entry => entry\.text\.includes\("Consulte a descrição oficial"\)\)\.length, 1/);
+console.log("Blood first-circle ritual source and test contract: 9 assertions passed.");
 console.log("Cultista first-circle ritual catalog contract: 7 assertions passed.");
 
