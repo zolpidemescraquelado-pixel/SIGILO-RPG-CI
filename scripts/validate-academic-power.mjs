@@ -18,10 +18,6 @@ const [resolver, store, contract, sheet, e2e, coverage, coverageTest, progressTe
   read("src/lib/ordem/persisted-state.mjs"),
   read("scripts/ordem-store-interlude.test.ts"),
   read("scripts/ordem-persisted-state.test.mjs"),
-  read("src/lib/ordem/data.ts"),
-  read("src/components/sigilo/sheet.tsx"),
-  read("scripts/ritual-shortcuts.test.mjs"),
-  read("src/lib/ordem/factory.ts"),
 ]);
 
 assert.match(resolver, /originId !== "academico" \|\| attribute !== "int"/);
@@ -118,13 +114,14 @@ assert.match(storeTests, /item enters inventory at the next mission/);
 assert.match(persistenceTests, /v13 migration preserves validated mission-found items and Criminal benefits/);
 console.log("Criminoso O Crime Compensa store/UI/persistence contract: 20 assertions passed.");
 
-const [cultistCatalog, cultistWizard, cultistTests, ritualData, ritualSheet, ritualTest] = await Promise.all([
+const [cultistCatalog, cultistWizard, cultistTests, ritualData, ritualSheet, ritualTest, ritualFactory] = await Promise.all([
   read("src/lib/ordem/paranormal-powers.mjs"),
   read("src/components/sigilo/wizard.tsx"),
   read("scripts/paranormal-powers.test.mjs"),
   read("src/lib/ordem/data.ts"),
   read("src/components/sigilo/sheet.tsx"),
   read("scripts/ritual-shortcuts.test.mjs"),
+  read("src/lib/ordem/factory.ts"),
 ]);
 assert.match(cultistCatalog, /export const PARANORMAL_POWERS/);
 assert.match(cultistCatalog, /requiredCount/);
