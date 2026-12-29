@@ -150,7 +150,7 @@ assert.match(ritualData, /name: "Coincidência Forçada", element: "energia"/);
 assert.match(ritualData, /name: "Embaralhar", element: "energia"/);
 assert.match(ritualData, /name: "Cinerária", element: "medo"/);
 assert.match(ritualSheet, /range: "Consultar livro", duration: "Consultar livro"/);
-assert.match(ritualTest, /official first-circle ritual list must match Livro v1\.3 p\. 122/);
+assert.ok(ritualTest.includes("official ${element} ritual list must match Livro v1.3 p. 122"), "ritual test must assert the official per-element list");
 assert.match(ritualTest, /entries\.length, 29/);
 console.log("Cultista first-circle ritual catalog contract: 7 assertions passed.");
 
