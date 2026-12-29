@@ -106,7 +106,7 @@ assert.match(sheet, /Escolher para próxima missão/);
 assert.match(sheet, /O CRIME COMPENSA · ISENTO/);
 assert.match(sheet, /isento do limite por patente nesta missão/);
 assert.match(sheet, /d\.loadUsed/);
-assert.match(persisted, /SIGILO_PERSIST_VERSION = 13/);
+assert.match(persisted, /SIGILO_PERSIST_VERSION = 14/);
 assert.match(persisted, /missionInventorySnapshot:/);
 assert.match(persisted, /criminalItemBenefits:/);
 assert.match(storeTests, /Criminoso can register only newly acquired inventory items/);
