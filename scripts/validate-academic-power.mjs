@@ -21,6 +21,7 @@ const [resolver, store, contract, sheet, e2e, coverage, coverageTest, progressTe
   read("src/lib/ordem/data.ts"),
   read("src/components/sigilo/sheet.tsx"),
   read("scripts/ritual-shortcuts.test.mjs"),
+  read("src/lib/ordem/factory.ts"),
 ]);
 
 assert.match(resolver, /originId !== "academico" \|\| attribute !== "int"/);
@@ -149,6 +150,8 @@ assert.match(ritualData, /name: "Cicatrização", element: "morte"/);
 assert.match(ritualData, /name: "Coincidência Forçada", element: "energia"/);
 assert.match(ritualData, /name: "Embaralhar", element: "energia"/);
 assert.match(ritualData, /name: "Cinerária", element: "medo"/);
+assert.match(ritualFactory, /name: "Cicatrização",[\\s\\S]*?element: "morte",[\\s\\S]*?3d8\\+3 PV/, "Heitor seed must use official Morte Cicatrização data");
+assert.match(ritualFactory, /name: "Embaralhar",[\\s\\S]*?element: "energia",[\\s\\S]*?três cópias ilusórias[\\s\\S]*?\\+6 na Defesa/, "Heitor seed must use official Energia Embaralhar data");
 assert.match(ritualSheet, /range: "Consultar livro", duration: "Consultar livro"/);
 assert.ok(ritualTest.includes("official ${element} ritual list must match Livro v1.3 p. 122"), "ritual test must assert the official per-element list");
 assert.match(ritualTest, /entries\.length, 29/);
