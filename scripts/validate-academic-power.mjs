@@ -183,6 +183,7 @@ const engineerGate = e2e.slice(
 assert.notEqual(engineerGate.length, 0, "Engineer Favorite Tool E2E gate must exist");
 assert.match(engineerGate, /Aumentar " \+ attribute/, "Engineer E2E must distribute initial attribute points before advancing the wizard");
 assert.doesNotMatch(engineerGate, /sigilo-wizard-subpanel/, "Engineer E2E must not select manual origin skills when the origin grants a fixed skill set");
+assert.doesNotMatch(engineerGate, /fixed origin skill set[^]*?getByRole\("button", \{ name: "Continuar" \}\)\.click\(\);[^]*?getByRole\("button", \{ name: "Continuar" \}\)\.click\(\);/, "Engineer E2E must skip the absent manual origin-skill wizard step");
 assert.match(e2e, /getByRole\("button", \{ name: "Mais", exact: true \}\)/, "Dice E2E navigation must use an exact accessible-name locator");
 assert.match(types, /favoriteToolGearId\?: string/);
 assert.match(sheet, /Ferramenta favorita/);
