@@ -159,9 +159,12 @@ assert.match(ritualData, /name: "Corpo Adaptado", element: "sangue"[^]*?calor e 
 assert.match(ritualData, /name: "Distorcer Aparência", element: "sangue"[^]*?\+10 em Enganação[^]*?seres escolhidos/);
 assert.match(ritualData, /name: "Fortalecimento Sensorial", element: "sangue"[^]*?Investigação, Luta, Percepção e Pontaria[^]*?surpreendido e desprevenido/);
 assert.match(ritualData, /name: "Ódio Incontrolável", element: "sangue"[^]*?resistência 5[^]*?ataque corpo a corpo adicional[^]*?metade do dano/);
-assert.equal((ritualData.match(/Consulte a descrição oficial/g) || []).length, 1, "only Cinerária should remain without a full first-circle description");
+assert.equal((ritualData.match(/Consulte a descrição oficial/g) || []).length, 0, "all first-circle rituals must have official descriptions");
 assert.match(ritualTest, /entries\.length, 29/);
 assert.match(ritualTest, /entries\.filter\(entry => entry\.text\.includes\("Consulte a descrição oficial"\)\)\.length, 1/);
+
+assert.match(ritualData, /name: "Cinerária", element: "medo"[^]*?nuvem de 6 m de raio[^]*?DT aumentada em \+5[^]*?custam –2 PE[^]*?dano maximizado/);
+console.log("Cinerária first-circle ritual source contract: 1 assertion passed.");
 console.log("Blood first-circle ritual source and test contract: 9 assertions passed.");
 console.log("Cultista first-circle ritual catalog contract: 7 assertions passed.");
 
