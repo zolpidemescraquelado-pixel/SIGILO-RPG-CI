@@ -173,3 +173,5 @@ jobs:
 # Revalidation after correcting the low-SAN synchronization expectation (private head ee6756e).
 
 # Revalidation after passing sanMax through healAgent/adjustPool and correcting low-SAN test input (private head 9770d15).
+
+# Revalidation after correcting exact-half-PV expectation and passing sanMax through adjustPool (private head 53a1bdf).
