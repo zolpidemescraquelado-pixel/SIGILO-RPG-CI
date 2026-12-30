@@ -167,3 +167,5 @@ jobs:
         run: |
           echo "Validated private source commit: $(git rev-parse HEAD)"
           echo "Branch: full-app/book-integration"
+
+# Trigger a clean run after the private branch advanced to ede46ecc; previous queued run checked out the preceding revision.
