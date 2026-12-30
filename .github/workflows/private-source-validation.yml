@@ -212,3 +212,4 @@ jobs:
 # Revalidate the real Combatente Ataque Especial E2E on private source commit 4b2e9156.
 # Revalidate Combatente Ataque Especial after selecting Gabriel's dossier in the E2E (private head 01cca390c211d32b4f2d43a0efb155f4aa640e9d).
 # Revalidate Combatente Ataque Especial after selecting Gabriel in its own E2E gate (private head 54924bc24f0fb7c26958ce2d914e30730c1b0905).
+# Revalidate Ataque Especial after fixing the weapon-card E2E locator (private head ca6b09e468d8159125697d5886f34f54fc865f25).
