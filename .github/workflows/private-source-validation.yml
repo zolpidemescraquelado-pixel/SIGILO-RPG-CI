@@ -257,3 +257,5 @@ jobs:
 # Revalidate after updating the academic integration guard to the canonical 33-unit progress snapshot.
 
 # Revalidate the 34-unit canonical ledger after CI #190 evidence promotion (private source 67ebd7d).
+
+# Revalidate canonical progress tests after synchronizing 34 validated units (private test commits 4a1c9d2e and ddd9a60f).
