@@ -205,4 +205,4 @@ jobs:
 
 # Revalidate current private branch after the cosmology page-reference regex fix (private head 0133eff2).
 
-# Revalidate the private source after adding the NEX 5% minimum-cost exception regression test (private head a89d59c3).
+# Revalidate after recording Combatente Ataque Especial implementation and CI evidence (private head 618f815c).
