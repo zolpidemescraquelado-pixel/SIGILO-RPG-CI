@@ -173,6 +173,7 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/26-perturbado-tabela-5-1.png
             ${{ runner.temp }}/sigilo-demo-visual-review/05-biblioteca.png
             ${{ runner.temp }}/sigilo-demo-visual-review/27-glossario-introdutorio.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/28-ataque-especial-combatente.png
           if-no-files-found: ignore
           retention-days: 30
 
@@ -207,3 +208,5 @@ jobs:
 # Revalidate current private branch after the cosmology page-reference regex fix (private head 0133eff2).
 
 # Revalidate after recording Combatente Ataque Especial implementation and CI evidence (private head 618f815c).
+
+# Revalidate the real Combatente Ataque Especial E2E on private source commit 4b2e9156.
