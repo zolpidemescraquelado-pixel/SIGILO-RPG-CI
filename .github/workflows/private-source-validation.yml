@@ -14,6 +14,7 @@ name: SIGILO private-source validation
 # Revalidation after adding real Mesa E2E coverage for Perturbado Table 5.1 (private head 6b82fd6).
 # Revalidation after fixing Perturbado E2E navigation to the Mesa combat tab (private head e69faec).
 # Revalidation after isolating Perturbado Table 5.1 E2E from the Criminoso item-transfer scenario (private head db03b034).
+# Revalidation after ensuring the Perturbado agent is added to the active Mesa encounter (private head 46e0c01).
 
 on:
   schedule:
@@ -153,6 +154,7 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/23-cultista-resistir-elemento.png
             ${{ runner.temp }}/sigilo-demo-visual-review/24-engenheiro-ferramenta-favorita.png
             ${{ runner.temp }}/sigilo-demo-visual-review/25-executivo-processo-otimizado.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/26-perturbado-tabela-5-1.png
           if-no-files-found: error
           retention-days: 3
 
