@@ -182,3 +182,5 @@ jobs:
 # Revalidate canonical progress assertions after updating to 13 validated units (private head 59dbd31).
 
 # Revalidate after private source advanced to a98cc8d: introductory element frequency and Medo behavior.
+
+# Revalidate after private source a9b0a4c: correct Medo wording assertion and avoid unsupported solo-manifestation claim.
