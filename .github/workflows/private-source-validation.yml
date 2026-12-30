@@ -171,3 +171,5 @@ jobs:
 # Trigger a clean run after the private branch advanced to ede46ecc; previous queued run checked out the preceding revision.
 
 # Revalidation after correcting the low-SAN synchronization expectation (private head ee6756e).
+
+# Revalidation after passing sanMax through healAgent/adjustPool and correcting low-SAN test input (private head 9770d15).
