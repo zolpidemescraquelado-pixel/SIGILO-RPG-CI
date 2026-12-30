@@ -7,6 +7,7 @@ name: SIGILO private-source validation
 # Revalidation after threat defenses editor implementation (private commit 05bb50a).
 # Revalidation after threat defense form round-trip tests (private commit cc209bc).
 # Revalidation after threat defense persistence and Mesa wiring tests (private commit b67828e).
+# Revalidation after inventorying threat defenses as an atomic Livro v1.3 unit (private head 4d9fab2).
 
 on:
   # Public-runner validation checks inventory, evidence and E2E without
