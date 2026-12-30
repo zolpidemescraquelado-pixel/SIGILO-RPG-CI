@@ -59,12 +59,12 @@ const criminalUnit = coverage.split("\\n").find(line => line.includes('id: "book
 assert.ok(criminalUnit?.includes('status: "VALIDADO"'), "Criminoso must be VALIDADO after successful store, persistence and E2E evidence");
 assert.ok(criminalUnit?.includes("ordem-store-interlude.test.ts") && criminalUnit.includes("ordem-persist-integration.test.mjs") && criminalUnit.includes("52575773927"), "Criminoso must retain implementation, test and CI evidence references");
 assert.ok(coverage.includes("actions/runs/52565921955"), "coverage must retain the successful E2E run as evidence");
-assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 12)"));
+assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 13)"));
 assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 12)"), "coverage test must use the 100-unit inventory percentage");
 assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 14`));
 assert.ok(coverageTest.includes("originPowers.every(unit => unit.implementationRefs.length > 0)"));
 assert.ok(coverageTest.includes("originPowers.every(unit => unit.testRefs.length > 0)"));
-assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsValidated, 12"));
+assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsValidated, 13"));
 console.log("Acadêmico store/UI/E2E/coverage integration contract: 23 assertions passed.");
 
 
