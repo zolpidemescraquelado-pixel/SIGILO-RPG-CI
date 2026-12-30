@@ -1,3 +1,4 @@
+# Revalidation after private source advanced to 08370dd: route canonical validation through the public runner controller.
 name: SIGILO private-source validation
 # Revalidate the latest private book-integration branch after glossary coverage changes.
 # Revalidate after mapping the 11 glossary and setup atomic units; ledger remains at 15 validated.
