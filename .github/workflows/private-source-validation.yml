@@ -1,4 +1,5 @@
 name: SIGILO private-source validation
+# Revalidate the latest private book-integration branch after glossary coverage changes.
 # Revalidation requested after aligning the progress test and academic contract with the 100-unit inventory.
 # Revalidation requested for the latest private threat-defense integration commit.
 # Validate the Livro v1.3 membrane rule resolver against the canonical private source; keep the private repository as source of truth.
