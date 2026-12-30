@@ -7,6 +7,7 @@ name: SIGILO private-source validation
 # Expand page 10–11 E2E coverage to all glossary categories and setup terms (private source 2567eb99).
 # Revalidate 11 introductory glossary units now carrying direct source and Library E2E evidence (private source e64f7e3b).
 # Align deterministic progress assertions with 26 evidence-backed validated units (private source bcafc153).
+# Align the academic source validator with the new 26-unit validated progress snapshot.
 # Revalidation requested after aligning the progress test and academic contract with the 100-unit inventory.
 # Revalidation requested for the latest private threat-defense integration commit.
 # Validate the Livro v1.3 membrane rule resolver against the canonical private source; keep the private repository as source of truth.
