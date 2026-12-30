@@ -4,6 +4,7 @@ name: SIGILO private-source validation
 # The private branch remains canonical; this public controller contains no private book asset or source copy.
 # Each controller update revalidates the current private branch head.
 # Revalidation after threat-profile JSX fragment fix (private commit 69ea7eda).
+# Revalidation after threat defenses editor implementation (private commit 05bb50a).
 
 on:
   # Public-runner validation checks inventory, evidence and E2E without
