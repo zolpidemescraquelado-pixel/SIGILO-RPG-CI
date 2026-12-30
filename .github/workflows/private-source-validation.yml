@@ -1,3 +1,4 @@
+# Trigger validation after book-coverage test expectations were aligned with the six implemented Combatente units and NEX 100 boundary.
 # Revalidation after private source advanced to 08370dd: route canonical validation through the public runner controller.
 # Permanent preflight: syntax, book ledger consistency and targeted regressions run before the broader suite.
 # Validate the versioned book workflow guard from private source head f39d374c.
