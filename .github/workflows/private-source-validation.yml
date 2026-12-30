@@ -210,3 +210,4 @@ jobs:
 # Revalidate after recording Combatente Ataque Especial implementation and CI evidence (private head 618f815c).
 
 # Revalidate the real Combatente Ataque Especial E2E on private source commit 4b2e9156.
+# Revalidate Combatente Ataque Especial after selecting Gabriel's dossier in the E2E (private head 01cca390c211d32b4f2d43a0efb155f4aa640e9d).
