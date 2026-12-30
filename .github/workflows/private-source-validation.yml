@@ -255,3 +255,5 @@ jobs:
 # Revalidate after correcting the Combatente implemented-status assertion to match the audited inventory (private commit b1ca4236).
 
 # Revalidate after updating the academic integration guard to the canonical 33-unit progress snapshot.
+
+# Revalidate the 34-unit canonical ledger after CI #190 evidence promotion (private source 67ebd7d).
