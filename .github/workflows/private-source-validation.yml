@@ -1,3 +1,4 @@
+# Validate the v1.3 Combatente power catalog, prerequisites and persistent sheet choices from private source head bb66e3b.
 # Revalidate Combatente trail registration after using the Ficha-scoped patch helper (private commit 76bac96).
 # Revalidate private source after switching the E2E to the Ficha tab before selecting NEX (private commit 0035306).
 # Revalidate Combatente trail E2E after explicitly reopening the sheet following reload (private source 54a0626).
