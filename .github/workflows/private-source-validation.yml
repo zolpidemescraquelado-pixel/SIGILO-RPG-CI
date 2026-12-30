@@ -169,3 +169,5 @@ jobs:
           echo "Branch: full-app/book-integration"
 
 # Trigger a clean run after the private branch advanced to ede46ecc; previous queued run checked out the preceding revision.
+
+# Revalidation after correcting the low-SAN synchronization expectation (private head ee6756e).
