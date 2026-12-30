@@ -1,4 +1,5 @@
 name: SIGILO private-source validation
+# Revalidation requested after aligning the progress test with the 100-unit inventory (private commit 9c22a926).
 # Revalidation requested for the latest private threat-defense integration commit.
 # Validate the Livro v1.3 membrane rule resolver against the canonical private source; keep the private repository as source of truth.
 # The private branch remains canonical; this public controller contains no private book asset or source copy.
@@ -10,9 +11,6 @@ name: SIGILO private-source validation
 # Revalidation after inventorying threat defenses as an atomic Livro v1.3 unit (private head 4d9fab2).
 
 on:
-  # Public-runner validation checks inventory, evidence and E2E without
-  # consuming the private repository's exhausted Actions minutes.
-  # Scheduled and controller-push runs re-check the latest private integration branch, including E2E fixes.
   schedule:
     - cron: "17 * * * *"
   push:
