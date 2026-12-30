@@ -33,6 +33,8 @@ name: SIGILO private-source validation
 # Revalidation after deriving Perturbado from the live SAN threshold and syncing scene SAN loss (private head 577f180).
 # Revalidation after correcting the half-PV test expectation to include Machucado (private head ede46ecc).
 
+# Revalidate after fixing Combatente inventory object boundary syntax (private head e2641848).
+
 on:
   schedule:
     - cron: "17 3 * * *"
