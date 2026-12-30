@@ -166,3 +166,5 @@ jobs:
           echo "Branch: full-app/book-integration"
 
 # Revalidation after exposing Perturbado Table 5.1 before initiative (private head 51fb4e4).
+
+# Revalidation after deriving Perturbado from the live SAN threshold and syncing scene SAN loss (private head 577f180).
