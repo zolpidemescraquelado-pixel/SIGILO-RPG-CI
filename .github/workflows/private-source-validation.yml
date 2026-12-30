@@ -217,3 +217,5 @@ jobs:
 # Revalidate Ataque Especial after aligning the E2E feedback assertion with the real UI message (private head 4f205d0c89fe874132713c156b89a2bab63c5938).
 
 # Revalidate after promoting Combatente Ataque Especial to VALIDADO with real UI evidence (private head 9d5a64ec).
+
+# Revalidate after repairing the Combatente inventory record structure (private head 7cecef0).
