@@ -204,3 +204,5 @@ jobs:
 # Revalidate canonical inventory after basic skill test reached VALIDADO with CI #129 live UI evidence (private head 5bf1ea7).
 
 # Revalidate current private branch after the cosmology page-reference regex fix (private head 0133eff2).
+
+# Revalidate the private source after adding the NEX 5% minimum-cost exception regression test (private head a89d59c3).
