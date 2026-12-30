@@ -146,7 +146,7 @@ jobs:
         run: if [ -f "$RUNNER_TEMP/sigilo-preview.pid" ]; then kill "$(cat "$RUNNER_TEMP/sigilo-preview.pid")" 2>/dev/null || true; fi
 
       - name: Upload book power E2E visual evidence
-        if: success()
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: book-powers-e2e-evidence
@@ -158,8 +158,9 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/23-cultista-resistir-elemento.png
             ${{ runner.temp }}/sigilo-demo-visual-review/24-engenheiro-ferramenta-favorita.png
             ${{ runner.temp }}/sigilo-demo-visual-review/25-executivo-processo-otimizado.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/26-teste-basico-pericia.png
             ${{ runner.temp }}/sigilo-demo-visual-review/26-perturbado-tabela-5-1.png
-          if-no-files-found: error
+          if-no-files-found: ignore
           retention-days: 3
 
       - name: Confirm canonical source revision
