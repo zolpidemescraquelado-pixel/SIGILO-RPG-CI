@@ -175,3 +175,5 @@ jobs:
 # Revalidation after passing sanMax through healAgent/adjustPool and correcting low-SAN test input (private head 9770d15).
 
 # Revalidation after correcting exact-half-PV expectation and passing sanMax through adjustPool (private head 53a1bdf).
+
+# Revalidation after correcting the SAN-at-half-PV expectation in the condition regression suite (private head 99edf38).
