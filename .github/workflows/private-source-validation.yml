@@ -1,3 +1,4 @@
+# Revalidate Combatente trail registration after using the Ficha-scoped patch helper (private commit 76bac96).
 # Revalidate private source after switching the E2E to the Ficha tab before selecting NEX (private commit 0035306).
 # Revalidate Combatente trail E2E after explicitly reopening the sheet following reload (private source 54a0626).
 # Validate Combatente trail registration, eligibility and persistence E2E from private source f23d4e7.
