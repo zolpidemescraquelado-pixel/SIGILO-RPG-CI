@@ -220,3 +220,4 @@ jobs:
 
 # Revalidate after repairing the Combatente inventory record structure (private head 7cecef0).
 # Revalidate after closing the Combatente Ataque Especial object record (private head 7c11d80e).
+# Revalidate after simplifying Combatente coverage array closure (private head a488ada5).
