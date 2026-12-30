@@ -237,3 +237,5 @@ jobs:
 # Revalidate strict coverage/progress parity after aligning the Combatente VALIDADO unit and 100-unit denominator tests (private source c529ea7a, 37ef7791, d40627c3).
 
 # Revalidate the synchronized private source after updating the academic integration guard.
+
+# Revalidate canonical private branch after Combatente trail ability persistence integration (private head d8274369).
