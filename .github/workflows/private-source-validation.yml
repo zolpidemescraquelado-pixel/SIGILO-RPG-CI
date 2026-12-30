@@ -9,6 +9,7 @@ name: SIGILO private-source validation
 # Revalidation after threat defense form round-trip tests (private commit cc209bc).
 # Revalidation after threat defense persistence and Mesa wiring tests (private commit b67828e).
 # Revalidation after inventorying threat defenses as an atomic Livro v1.3 unit (private head 4d9fab2).
+# Revalidation after wiring the persisted Perturbado Table 5.1 flow into the Mesa (private head 57aff9b).
 
 on:
   schedule:
