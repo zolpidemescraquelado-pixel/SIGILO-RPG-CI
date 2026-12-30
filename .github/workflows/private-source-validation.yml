@@ -251,3 +251,5 @@ jobs:
 # Revalidate after correcting the Combatente inventory expectation: powers remain unaudited until dedicated UI E2E evidence exists (private commit 2eb663bf).
 
 # Revalidate after correcting the Combatente implemented-status assertion to match the audited inventory (private commit b1ca4236).
+
+# Revalidate after updating the academic integration guard to the canonical 33-unit progress snapshot.
