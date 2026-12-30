@@ -92,7 +92,7 @@ jobs:
 
       - name: Validate book inventory and integration progress
         working-directory: private-source
-        run: node --test scripts/book-catalog.test.mjs scripts/academic-power.test.mjs scripts/book-coverage.test.mjs scripts/book-integration-progress.test.mjs scripts/ordem-membrane-engine.test.mjs scripts/engineer-favorite-tool.test.mjs scripts/paranormal-powers.test.mjs scripts/ritual-shortcuts.test.mjs scripts/executive-process.test.mjs scripts/executive-process-store-contract.test.mjs
+        run: node --test scripts/book-catalog.test.mjs scripts/academic-power.test.mjs scripts/book-coverage.test.mjs scripts/book-integration-progress.test.mjs scripts/ordem-membrane-engine.test.mjs scripts/engineer-favorite-tool.test.mjs scripts/paranormal-powers.test.mjs scripts/ritual-shortcuts.test.mjs scripts/executive-process.test.mjs scripts/executive-process-store-contract.test.mjs scripts/combatente-special-attack.test.mjs
 
       - name: Validate Acadêmico store and UI integration contract
         working-directory: private-source
