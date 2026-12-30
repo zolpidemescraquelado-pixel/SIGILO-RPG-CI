@@ -6,6 +6,7 @@ name: SIGILO private-source validation
 # Revalidation after threat-profile JSX fragment fix (private commit 69ea7eda).
 # Revalidation after threat defenses editor implementation (private commit 05bb50a).
 # Revalidation after threat defense form round-trip tests (private commit cc209bc).
+# Revalidation after threat defense persistence and Mesa wiring tests (private commit b67828e).
 
 on:
   # Public-runner validation checks inventory, evidence and E2E without
