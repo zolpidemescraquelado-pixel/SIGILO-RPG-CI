@@ -16,6 +16,9 @@ name: SIGILO private-source validation
 # Revalidation after isolating Perturbado Table 5.1 E2E from the Criminoso item-transfer scenario (private head db03b034).
 # Revalidation after ensuring the Perturbado agent is added to the active Mesa encounter (private head 46e0c01).
 # Temporary diagnostics to distinguish persisted condition hydration from Mesa UI visibility (private head d25c576).
+# Revalidation after exposing Perturbado Table 5.1 before initiative (private head 51fb4e4).
+# Revalidation after deriving Perturbado from the live SAN threshold and syncing scene SAN loss (private head 577f180).
+# Revalidation after correcting the half-PV test expectation to include Machucado (private head ede46ecc).
 
 on:
   schedule:
@@ -164,7 +167,3 @@ jobs:
         run: |
           echo "Validated private source commit: $(git rev-parse HEAD)"
           echo "Branch: full-app/book-integration"
-
-# Revalidation after exposing Perturbado Table 5.1 before initiative (private head 51fb4e4).
-
-# Revalidation after deriving Perturbado from the live SAN threshold and syncing scene SAN loss (private head 577f180).
