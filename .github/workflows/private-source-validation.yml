@@ -186,3 +186,4 @@ jobs:
 # Revalidate after private source a9b0a4c: correct Medo wording assertion and avoid unsupported solo-manifestation claim.
 
 # Revalidate after private source commit fa9e59797f10ce23776e5d28b2d3c0a286d4d15b: deterministic basic skill test resolution.
+# Revalidation after adding live sheet UI evidence for the basic skill test (private head 83f6f671).
