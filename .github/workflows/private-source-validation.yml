@@ -1,4 +1,6 @@
 # Revalidation after private source advanced to 08370dd: route canonical validation through the public runner controller.
+# Permanent preflight: syntax, book ledger consistency and targeted regressions run before the broader suite.
+# Validate the versioned book workflow guard from private source head f39d374c.
 name: SIGILO private-source validation
 # Revalidate the latest private book-integration branch after glossary coverage changes.
 # Revalidate after mapping the 11 glossary and setup atomic units; ledger remains at 15 validated.
@@ -41,6 +43,14 @@ on:
       - "scripts/validate-academic-power.mjs"
       - "scripts/ritual-shortcuts.test.mjs"
       - "scripts/book-catalog.test.mjs"
+      - "scripts/book-coverage.test.mjs"
+      - "scripts/book-integration-progress.test.mjs"
+      - "scripts/book-workflow-guard.test.mjs"
+      - "scripts/verify-book-workflow.mjs"
+      - "src/lib/ordem/book-coverage.mjs"
+      - "src/lib/ordem/book-integration-progress.mjs"
+      - "src/lib/ordem/book-integration-goal.mjs"
+      - "package.json"
       - "scripts/demo-e2e.mjs"
   workflow_dispatch:
 
@@ -93,7 +103,7 @@ jobs:
 
       - name: Validate book inventory and integration progress
         working-directory: private-source
-        run: node --test scripts/book-catalog.test.mjs scripts/academic-power.test.mjs scripts/book-coverage.test.mjs scripts/book-integration-progress.test.mjs scripts/ordem-membrane-engine.test.mjs scripts/engineer-favorite-tool.test.mjs scripts/paranormal-powers.test.mjs scripts/ritual-shortcuts.test.mjs scripts/executive-process.test.mjs scripts/executive-process-store-contract.test.mjs scripts/combatente-special-attack.test.mjs
+        run: npm run verify:book-workflow && node --test scripts/academic-power.test.mjs scripts/ordem-membrane-engine.test.mjs scripts/engineer-favorite-tool.test.mjs scripts/paranormal-powers.test.mjs scripts/ritual-shortcuts.test.mjs scripts/executive-process.test.mjs scripts/executive-process-store-contract.test.mjs
 
       - name: Validate Acadêmico store and UI integration contract
         working-directory: private-source
