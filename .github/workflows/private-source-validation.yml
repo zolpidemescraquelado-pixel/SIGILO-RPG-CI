@@ -22,7 +22,7 @@ name: SIGILO private-source validation
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17 3 * * *"
   push:
     branches: [main]
     paths:
@@ -38,7 +38,7 @@ permissions:
 
 concurrency:
   group: sigilo-private-source-validation
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   validate:
@@ -161,7 +161,7 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/26-teste-basico-pericia.png
             ${{ runner.temp }}/sigilo-demo-visual-review/26-perturbado-tabela-5-1.png
           if-no-files-found: ignore
-          retention-days: 3
+          retention-days: 30
 
       - name: Confirm canonical source revision
         working-directory: private-source
