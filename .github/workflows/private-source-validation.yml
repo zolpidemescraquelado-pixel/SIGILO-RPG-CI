@@ -164,3 +164,5 @@ jobs:
         run: |
           echo "Validated private source commit: $(git rev-parse HEAD)"
           echo "Branch: full-app/book-integration"
+
+# Revalidation after exposing Perturbado Table 5.1 before initiative (private head 51fb4e4).
