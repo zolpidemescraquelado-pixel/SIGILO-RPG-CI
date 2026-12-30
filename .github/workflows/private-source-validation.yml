@@ -4,6 +4,7 @@ name: SIGILO private-source validation
 # Retry validation after fixing the glossary array separator.
 # Validate the expanded introductory glossary in the real Library E2E after private source 536ae373.
 # Retry the Library glossary E2E after removing a brittle post-navigation text-detachment assertion (private source 05d053ad).
+# Expand page 10–11 E2E coverage to all glossary categories and setup terms (private source 2567eb99).
 # Revalidation requested after aligning the progress test and academic contract with the 100-unit inventory.
 # Revalidation requested for the latest private threat-defense integration commit.
 # Validate the Livro v1.3 membrane rule resolver against the canonical private source; keep the private repository as source of truth.
