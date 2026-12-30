@@ -219,3 +219,4 @@ jobs:
 # Revalidate after promoting Combatente Ataque Especial to VALIDADO with real UI evidence (private head 9d5a64ec).
 
 # Revalidate after repairing the Combatente inventory record structure (private head 7cecef0).
+# Revalidate after closing the Combatente Ataque Especial object record (private head 7c11d80e).
