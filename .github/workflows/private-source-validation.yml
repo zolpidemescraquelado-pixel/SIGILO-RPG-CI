@@ -261,3 +261,5 @@ jobs:
 # Revalidate canonical progress tests after synchronizing 34 validated units (private test commits 4a1c9d2e and ddd9a60f).
 
 # Revalidate Combatente skill-training selection and persistence from private source branch after adding dedicated helper, sheet flow and E2E.
+
+# Re-run validation after correcting the skill-training repeat-selection fixture to include promoted skill ranks.
