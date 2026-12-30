@@ -179,3 +179,4 @@ jobs:
 # Revalidation after correcting the SAN-at-half-PV expectation in the condition regression suite (private head 99edf38).
 # Revalidate after source-auditing and promoting Perturbado to VALIDADO (private head 0649f657).
 # Revalidate after aligning inventory tests with Perturbado VALIDADO (private head 3648f19).
+# Revalidate canonical progress assertions after updating to 13 validated units (private head 59dbd31).
