@@ -192,6 +192,7 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/05-biblioteca.png
             ${{ runner.temp }}/sigilo-demo-visual-review/27-glossario-introdutorio.png
             ${{ runner.temp }}/sigilo-demo-visual-review/28-ataque-especial-combatente.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/29-poderes-combatente-progressao.png
           if-no-files-found: ignore
           retention-days: 30
 
