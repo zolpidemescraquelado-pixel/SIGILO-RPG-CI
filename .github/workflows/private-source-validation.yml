@@ -177,3 +177,4 @@ jobs:
 # Revalidation after correcting exact-half-PV expectation and passing sanMax through adjustPool (private head 53a1bdf).
 
 # Revalidation after correcting the SAN-at-half-PV expectation in the condition regression suite (private head 99edf38).
+# Revalidate after source-auditing and promoting Perturbado to VALIDADO (private head 0649f657).
