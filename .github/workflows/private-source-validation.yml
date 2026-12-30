@@ -11,6 +11,7 @@ name: SIGILO private-source validation
 # Revalidation after inventorying threat defenses as an atomic Livro v1.3 unit (private head 4d9fab2).
 # Revalidation after wiring the persisted Perturbado Table 5.1 flow into the Mesa (private head 57aff9b).
 # Revalidation after adding real Mesa E2E coverage for Perturbado Table 5.1 (private head 6b82fd6).
+# Revalidation after fixing Perturbado E2E navigation to the Mesa combat tab (private head e69faec).
 
 on:
   schedule:
