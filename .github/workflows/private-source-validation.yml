@@ -2,6 +2,7 @@ name: SIGILO private-source validation
 # Revalidate the latest private book-integration branch after glossary coverage changes.
 # Revalidate after mapping the 11 glossary and setup atomic units; ledger remains at 15 validated.
 # Retry validation after fixing the glossary array separator.
+# Validate the expanded introductory glossary in the real Library E2E after private source 536ae373.
 # Revalidation requested after aligning the progress test and academic contract with the 100-unit inventory.
 # Revalidation requested for the latest private threat-defense integration commit.
 # Validate the Livro v1.3 membrane rule resolver against the canonical private source; keep the private repository as source of truth.
@@ -163,6 +164,7 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/25-executivo-processo-otimizado.png
             ${{ runner.temp }}/sigilo-demo-visual-review/26-teste-basico-pericia.png
             ${{ runner.temp }}/sigilo-demo-visual-review/26-perturbado-tabela-5-1.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/05-biblioteca.png
           if-no-files-found: ignore
           retention-days: 30
 
