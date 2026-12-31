@@ -108,7 +108,7 @@ assert.match(sheet, /Escolher para próxima missão/);
 assert.match(sheet, /O CRIME COMPENSA · ISENTO/);
 assert.match(sheet, /isento do limite por patente nesta missão/);
 assert.match(sheet, /d\.loadUsed/);
-assert.match(persisted, /SIGILO_PERSIST_VERSION = 14/);
+assert.match(persisted, /SIGILO_PERSIST_VERSION = 15/);
 assert.match(persisted, /missionInventorySnapshot:/);
 assert.match(persisted, /criminalItemBenefits:/);
 assert.match(storeTests, /Criminoso can register only newly acquired inventory items/);
@@ -140,13 +140,39 @@ assert.match(e2e, /Cultista Arrependido/);
 assert.match(e2e, /getByRole\("region", \{ name: "Escolha um poder paranormal" \}\)\.getByLabel\("Poder paranormal"\)/, "Cultista E2E must target the accessible power label, not an ambiguous select");
 assert.match(e2e, /powerSelect\.inputValue\(\), "aprender-ritual"/, "Cultista E2E must assert the selected Learn Ritual native select value");
 assert.ok(e2e.indexOf("Cultist agent must be stored in the persisted app state") < e2e.indexOf("const readPowerCard"), "Cultista E2E must inspect persisted power before asserting sheet rendering");
-assert.match(e2e, /Cultist Resistir a Elemento persists and displays resistance with matching affinity/);
+assert.match(e2e, /Cultist Resistir a Elemento keeps resistance 10 while NEX 50 affinity remains pending/);
 assert.match(e2e, /elementalResistances/);
 assert.match(e2e, /23-cultista-resistir-elemento\.png/);
 assert.match(e2e, /input\.value === "Aprender Ritual"/, "Cultista E2E must locate Learn Ritual by its controlled input value, not inner text");
 assert.match(e2e, /await page\.waitForFunction\(\(\) => \[\.\.\.document\.querySelectorAll\("\.sigilo-ability-card"\)\]/, "Cultista E2E must wait for the rendered ability input value before checking the ficha");
 assert.ok(e2e.includes(String.raw`const freeTarget = Number(statusText.match(/\/(\d+)/)?.[1] ?? 0);`), "Cultista E2E must parse the free-skill target with a valid regular expression");
 console.log("Cultista Arrependido catalog/creation/sanity contract: 12 assertions passed.");
+
+const [affinityRule, affinityStore, storeMutations, affinityStoreTests] = await Promise.all([
+  read("src/lib/ordem/paranormal-powers.mjs"),
+  read("src/lib/ordem/store-paranormal-affinity.ts"),
+  read("src/lib/ordem/store-agent-mutations.ts"),
+  read("scripts/paranormal-affinity-store.test.ts"),
+]);
+assert.match(types, /pendingAffinity\?: AffinityElementId/);
+assert.match(affinityRule, /PARANORMAL_AFFINITY_ELEMENTS/);
+assert.match(affinityRule, /choosePendingParanormalAffinity/);
+assert.match(affinityRule, /agent\.nex < 50/);
+assert.match(affinityRule, /affinity-choice-already-made/);
+assert.match(affinityStore, /chooseParanormalAffinity/);
+assert.match(contract, /chooseParanormalAffinity: \(agentId: string, element: AffinityElementId\)/);
+assert.match(storeMutations, /next\.affinity = agent\.affinity/);
+assert.match(storeMutations, /next\.pendingAffinity = agent\.pendingAffinity/);
+assert.match(sheet, /Conexão elemental · NEX 50%/);
+assert.match(sheet, /Escolha uma vez entre Conhecimento, Energia, Morte ou Sangue/);
+assert.match(e2e, /pendingAffinity: candidates\[0\]\.pendingAffinity/);
+assert.match(e2e, /pendingAffinity choice must remain visible after reload/);
+assert.match(e2e, /the NEX 50 connection must not awaken affinity immediately/);
+assert.match(e2e, /pending affinity must not raise Resistir a Elemento yet/);
+assert.match(persistenceTests, /v15 migration preserves legacy affinity/);
+assert.match(affinityStoreTests, /dedicated affinity store action records an immutable pending choice/);
+console.log("Pending affinity choice, store guard and v15 persistence contract: 16 assertions passed.");
+
 
 assert.match(ritualData, /name: "Cicatrização", element: "morte"/);
 assert.match(ritualData, /name: "Coincidência Forçada", element: "energia"/);
