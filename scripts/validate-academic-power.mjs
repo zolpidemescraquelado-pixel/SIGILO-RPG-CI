@@ -166,7 +166,7 @@ assert.match(storeMutations, /next\.pendingAffinity = agent\.pendingAffinity/);
 assert.match(sheet, /Conexão elemental · NEX 50%/);
 assert.match(sheet, /Escolha uma vez entre Conhecimento, Energia, Morte ou Sangue/);
 assert.match(e2e, /pendingAffinity: candidates\[0\]\.pendingAffinity/);
-assert.match(e2e, /pendingAffinity choice must remain visible after reload/);
+assert.match(e2e, /pending affinity choice must remain visible after reload/);
 assert.match(e2e, /the NEX 50 connection must not awaken affinity immediately/);
 assert.match(e2e, /pending affinity must not raise Resistir a Elemento yet/);
 assert.match(persistenceTests, /v15 migration preserves legacy affinity/);
