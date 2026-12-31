@@ -1,3 +1,4 @@
+# Revalidate full affinity-choice integration after correcting v15 rehydration assertion in private source (commit b3ad4ef; continuity update 36c6f0d).
 # Revalidate affinity choice flow after updating CI contract for persistence v15, refreshed E2E gate and repaired TypeScript store signature (private source head fc5073f).
 # Revalidate after correcting the literal newline escape in the affinity rule test import (private source head 255dd29).
 # Validate the pending NEX 50 affinity choice, legacy-safe persistence v15, dedicated store action, Sheet UI and reload E2E (private source head 48e5687).
