@@ -169,6 +169,8 @@ assert.match(sheet, /function Ficha\(\{ agent \}: \{ agent: Agent \}\) \{[\s\S]*
 assert.match(sheet, /Escolha uma vez entre Conhecimento, Energia, Morte ou Sangue/);
 assert.match(e2e, /pendingAffinity: candidates\[0\]\.pendingAffinity/);
 assert.match(e2e, /pending affinity choice must remain visible after reload/);
+assert.ok(!e2e.includes('getByLabel("NEX")'), "E2E must use exact matching for the NEX selector because the affinity label also contains NEX");
+assert.equal((e2e.match(/getByLabel\("NEX", \{ exact: true \}\)/g) || []).length, 5, "all five NEX selectors must use exact label matching");
 assert.match(e2e, /the NEX 50 connection must not awaken affinity immediately/);
 assert.match(e2e, /pending affinity must not raise Resistir a Elemento yet/);
 assert.match(persistenceTests, /v15 migration preserves legacy affinity/);
