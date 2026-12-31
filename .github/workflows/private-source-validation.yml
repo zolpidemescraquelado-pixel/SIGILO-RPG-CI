@@ -1,3 +1,4 @@
+# Revalidate after correcting the literal newline escape in the affinity rule test import (private source head 255dd29).
 # Validate the pending NEX 50 affinity choice, legacy-safe persistence v15, dedicated store action, Sheet UI and reload E2E (private source head 48e5687).
 # Revalidate private source after correcting printed-page to physical-PDF offset and Chapter 5 page 110 mapping (private commits b9c015e and 2d2b95d).
 # Validate the new Chapter 5 paranormal power and affinity inventory contract (private source commits fc47482 and 0aa4fa5).
