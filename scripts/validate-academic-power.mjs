@@ -175,7 +175,18 @@ assert.match(e2e, /the NEX 50 connection must not awaken affinity immediately/);
 assert.match(e2e, /pending affinity must not raise Resistir a Elemento yet/);
 assert.match(persistenceTests, /v15 migration preserves legacy affinity/);
 assert.match(affinityStoreTests, /dedicated affinity store action records an immutable pending choice/);
-console.log("Pending affinity choice, store guard and v15 persistence contract: 16 assertions passed.");
+assert.match(affinityRule, /resolveParanormalPowerAcquisition/);
+assert.match(affinityRule, /paranormal-ritual-limit-reached/);
+assert.match(affinityStore, /acquireCombatenteTranscender/);
+assert.match(contract, /acquireCombatenteTranscender/);
+assert.match(storeMutations, /next\.transcender = agent\.transcender/);
+assert.match(sheet, /const acquireCombatenteTranscender = useSigilo/);
+assert.match(sheet, /Poder paranormal de Transcender/);
+assert.match(sheet, /Confirmar Transcendência/);
+assert.match(affinityStoreTests, /Transcender atomically records the Combatente slot/);
+assert.match(e2e, /the first subsequent Transcendence must awaken the pending affinity/);
+assert.match(e2e, /the matching affinity raises the visible Resistir a Elemento value to 20/);
+console.log("Pending affinity choice, transactional Transcender acquisition, store guard and v15 persistence contract: 27 assertions passed.");
 
 
 assert.match(ritualData, /name: "Cicatrização", element: "morte"/);
