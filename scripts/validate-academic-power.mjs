@@ -164,6 +164,8 @@ assert.match(contract, /chooseParanormalAffinity: \(agentId: string, element: Af
 assert.match(storeMutations, /next\.affinity = agent\.affinity/);
 assert.match(storeMutations, /next\.pendingAffinity = agent\.pendingAffinity/);
 assert.match(sheet, /Conexão elemental · NEX 50%/);
+assert.match(sheet, /function Ficha\(\{ agent \}: \{ agent: Agent \}\) \{[\s\S]*?const chooseParanormalAffinity = useSigilo\(\(s\) => s\.chooseParanormalAffinity\);/);
+assert.match(sheet, /function Ficha\(\{ agent \}: \{ agent: Agent \}\) \{[\s\S]*?const \[affinityFeedback, setAffinityFeedback\] = useState\(""\);/);
 assert.match(sheet, /Escolha uma vez entre Conhecimento, Energia, Morte ou Sangue/);
 assert.match(e2e, /pendingAffinity: candidates\[0\]\.pendingAffinity/);
 assert.match(e2e, /pending affinity choice must remain visible after reload/);
