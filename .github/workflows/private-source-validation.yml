@@ -264,3 +264,5 @@ jobs:
 # Revalidate Combatente skill-training selection and persistence from private source branch after adding dedicated helper, sheet flow and E2E.
 
 # Re-run validation after correcting the skill-training repeat-selection fixture to include promoted skill ranks.
+
+# Reconcile Combatente Treinamento em Perícia as VALIDADO with CI #196 E2E evidence; canonical book progress 35/100.
