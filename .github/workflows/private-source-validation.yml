@@ -1,3 +1,4 @@
+# Revalidate after fixing the two literal newline escapes blocking Vite build (private source head ba68ec0); require full E2E.
 # Revalidate after decoupling legacy affinity rejection test from rejection-reason ordering (private source head 614a3f0).
 # Revalidate full affinity-choice integration after correcting v15 rehydration assertion in private source (commit b3ad4ef; continuity update 36c6f0d).
 # Revalidate affinity choice flow after updating CI contract for persistence v15, refreshed E2E gate and repaired TypeScript store signature (private source head fc5073f).
