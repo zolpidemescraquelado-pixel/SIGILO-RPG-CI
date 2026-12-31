@@ -185,7 +185,7 @@ assert.match(sheet, /Poder paranormal de Transcender/);
 assert.match(sheet, /Confirmar Transcendência/);
 assert.match(affinityStoreTests, /Transcender atomically records the Combatente slot/);
 assert.match(e2e, /the first subsequent Transcendence must awaken the pending affinity/);
-assert.match(e2e, /the matching affinity raises the visible Resistir a Elemento value to 20/);
+assert.match(e2e, /base resistance remains 10; the matching affinity raises the effective value to 20/);
 console.log("Pending affinity choice, transactional Transcender acquisition, store guard and v15 persistence contract: 27 assertions passed.");
 
 
