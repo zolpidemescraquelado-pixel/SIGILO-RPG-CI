@@ -1,3 +1,4 @@
+# Revalidate private source after correcting printed-page to physical-PDF offset and Chapter 5 page 110 mapping (private commits b9c015e and 2d2b95d).
 # Validate the new Chapter 5 paranormal power and affinity inventory contract (private source commits fc47482 and 0aa4fa5).
 # Revalidate SIGILO continuity rules after correcting the established public-mirror CI architecture (private source commits 4648dd5 and 376dae0).
 # Revalidate after adding paranormal-powers.test.mjs to the full Ordem regression command (private source 029f06ca6549b28fa2efa52483ff2a0ccf02e118).
