@@ -1,3 +1,4 @@
+# Revalidate SIGILO continuity rules after correcting the established public-mirror CI architecture (private source commits 4648dd5 and 376dae0).
 # Revalidate after adding paranormal-powers.test.mjs to the full Ordem regression command (private source 029f06ca6549b28fa2efa52483ff2a0ccf02e118).
 # Revalidate private source after fixing Combatente training E2E to use two trained skills (private commit c765352).
 # Validate the v1.3 Combatente power catalog, prerequisites and persistent sheet choices from private source head bb66e3b.
