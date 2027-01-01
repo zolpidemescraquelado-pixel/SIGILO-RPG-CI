@@ -269,7 +269,7 @@ assert.match(favoriteTrailE2E, /data-effective-category="1"/);
 assert.match(favoriteTrailE2E, /CATEGORIA II → I · ARMA FAVORITA/);
 assert.match(favoriteTrailE2E, /getByRole\("button", \{ name: "Soltar", exact: true \}\)\.isDisabled\(\)/);
 assert.match(favoriteTrailE2E, /A Favorita weapon cannot be removed while the benefit is active/);
-assert.match(e2e, /base resistance remains 10; the matching affinity raises the effective value to 20/);
+assert.match(e2e, /awakening affinity alone does not upgrade Resistir a Elemento; a second matching power record is required/);
 console.log("NEX 50 Affinity, Combatente Versatility and source-aware Transcender store/UI/E2E contracts passed.");
 
 
