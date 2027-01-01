@@ -141,6 +141,21 @@ assert.match(e2e, /getByRole\("region", \{ name: "Escolha um poder paranormal" \
 assert.match(e2e, /powerSelect\.inputValue\(\), "aprender-ritual"/, "Cultista E2E must assert the selected Learn Ritual native select value");
 assert.ok(e2e.indexOf("Cultist agent must be stored in the persisted app state") < e2e.indexOf("const readPowerCard"), "Cultista E2E must inspect persisted power before asserting sheet rendering");
 assert.match(e2e, /Cultist Resistir a Elemento keeps resistance 10 while NEX 50 affinity remains pending/);
+const cultistPowerGate = e2e.slice(
+  e2e.indexOf('await gate("Cultist paranormal power selection and initial half-Sanity persist after reload"'),
+  e2e.indexOf('await gate("Cultist Resistir a Elemento keeps resistance 10 while NEX 50 affinity remains pending"'),
+);
+assert.match(cultistPowerGate, /getByRole\("radio", \{ name: \/Especialista\/ \}\)/, "initial half-Sanity E2E must explicitly select Specialist (16 -> 8)");
+assert.match(cultistPowerGate, /classId: candidates\[0\]\.classId/);
+assert.match(cultistPowerGate, /persistedAgent\.classId, "especialista"/);
+const cultistTranscenderGate = e2e.slice(
+  e2e.indexOf('await gate("Cultist Resistir a Elemento keeps resistance 10 while NEX 50 affinity remains pending"'),
+  e2e.indexOf('await gate("Artist Magnum Opus'),
+);
+assert.match(cultistTranscenderGate, /getByRole\("radio", \{ name: \/Combatente\/ \}\)/, "Transcender E2E must explicitly select Combatente");
+assert.match(cultistTranscenderGate, /Luta ou Pontaria/);
+assert.match(cultistTranscenderGate, /Fortitude ou Reflexos/);
+assert.match(cultistTranscenderGate, /stored\.classId, "combatente"/);
 assert.match(e2e, /elementalResistances/);
 assert.match(e2e, /23-cultista-resistir-elemento\.png/);
 assert.match(e2e, /input\.value === "Aprender Ritual"/, "Cultista E2E must locate Learn Ritual by its controlled input value, not inner text");
