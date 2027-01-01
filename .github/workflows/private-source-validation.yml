@@ -326,3 +326,5 @@ jobs:
 # Validate Arma de Sangue: 1d6 scene-bound manifestation, Blood Affinity permanent 1d10, once-per-turn extra Agredir, NEX 5 PE limit, reload and scene lifecycle (private source head e381f9aca89d534d7af22a27d5825f903bbabf7c).
 
 # Revalidate Arma de Sangue E2E with complete paranormal Ability fixture fields (private source head 43d5b4a3c379bb76d783a3ce804cbeb1476ebf9b).
+
+# Revalidate Arma de Sangue E2E using the actual weapon-name input value instead of card text (private source head 671752500081e533a89638405aabf163b43b2754).
