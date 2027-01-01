@@ -155,7 +155,7 @@ const cultistTranscenderGate = e2e.slice(
 assert.match(cultistTranscenderGate, /getByRole\("radio", \{ name: \/Combatente\/ \}\)/, "Transcender E2E must explicitly select Combatente");
 assert.match(cultistTranscenderGate, /Luta ou Pontaria/);
 assert.match(cultistTranscenderGate, /Fortitude ou Reflexos/);
-assert.match(cultistTranscenderGate, /stored\.classId, "combatente"/);
+assert.match(cultistTranscenderGate, /stored\?\.classId, "combatente"/);
 assert.match(e2e, /elementalResistances/);
 assert.match(e2e, /23-cultista-resistir-elemento\.png/);
 assert.match(e2e, /input\.value === "Aprender Ritual"/, "Cultista E2E must locate Learn Ritual by its controlled input value, not inner text");
