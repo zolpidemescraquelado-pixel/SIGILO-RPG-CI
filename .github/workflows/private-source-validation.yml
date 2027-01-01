@@ -302,3 +302,5 @@ jobs:
 # Validate Causalidade Fortuita clue-search DT, scene-scoped consumption, permanent affinity, persistence, and ficha E2E (private source head b88c9212a3a692fa4d381a02218339d7c069b689).
 
 # Validate Sensitivo -O opposed checks, tie rerolls, separate dice presentation, and mobile ficha E2E (private source head f0c5ce32aa39b6fee5905d72d02e52c07a8a339a).
+
+# Revalidate Sensitivo opposed rolls after rejecting negative extra-die inputs (private source head 40a563a3dbbc92d699bdde67f341f5908c040bc1).
