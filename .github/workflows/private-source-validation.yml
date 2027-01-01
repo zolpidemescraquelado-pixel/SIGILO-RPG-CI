@@ -304,3 +304,5 @@ jobs:
 # Validate Sensitivo -O opposed checks, tie rerolls, separate dice presentation, and mobile ficha E2E (private source head f0c5ce32aa39b6fee5905d72d02e52c07a8a339a).
 
 # Revalidate Sensitivo opposed rolls after rejecting negative extra-die inputs (private source head 40a563a3dbbc92d699bdde67f341f5908c040bc1).
+
+# Validate Percepção Paranormal clue-search rerolls (one d20, two with matching Affinity), mandatory second result, persistent roll metadata, and browser E2E without Causalidade Fortuita (private source head fd5c2090cd51b9ac0fa41bdb1e43e32131b8637b).
