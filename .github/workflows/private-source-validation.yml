@@ -292,3 +292,5 @@ jobs:
 # Revalidate after restoring fixed-cost skill actions under the Livro v1.3 minimum-cost exception (private source head e59cd71ca4ae9f86186109c5a3e9143f2a85ea5b).
 
 # Validate Precognição Affinity immunity to Desprevenido only, including persistence and real ficha E2E (private source head 82de0d115616769a31a50d443bed0e8698465d4a).
+
+# Revalidate after raising the Precognição patch fixture above the derived Machucado threshold (private source head 6c72ed7ab9bbd66b5006217939266a08d287906b).
