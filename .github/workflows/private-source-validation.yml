@@ -124,6 +124,8 @@ jobs:
       - name: Validate book inventory and integration progress
         working-directory: private-source
         run: |
+          echo "Canonical source branch: full-app/book-integration"
+          echo "Canonical source commit: $(git rev-parse HEAD)"
           npm run verify:book-workflow
           node --input-type=module -e 'import { BOOK_INTEGRATION_PROGRESS as progress } from "./src/lib/ordem/book-integration-progress.mjs"; console.log("BOOK_V1_3_PROGRESS " + JSON.stringify(progress));'
           node --test scripts/academic-power.test.mjs scripts/ordem-membrane-engine.test.mjs scripts/engineer-favorite-tool.test.mjs scripts/paranormal-powers.test.mjs scripts/ritual-shortcuts.test.mjs scripts/executive-process.test.mjs scripts/executive-process-store-contract.test.mjs
