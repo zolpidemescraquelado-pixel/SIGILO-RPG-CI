@@ -243,6 +243,7 @@ const versatilityE2E = e2e.slice(
   e2e.indexOf('await gate("Artist Magnum Opus'),
 );
 assert.match(versatilityE2E, /getByLabel\("Trilha", \{ exact: true \}\)\.selectOption\("aniquilador"\)/);
+assert.match(versatilityE2E, /getByRole\("tab", \{ name: \/Ficha\/ \}\)\.click\(\)/, "Versatility E2E must open the editable Ficha tab after reload");
 assert.match(versatilityE2E, /Tipo de escolha da Versatilidade/);
 assert.match(versatilityE2E, /Poder de Combatente da Versatilidade/);
 assert.match(versatilityE2E, /Poder paranormal recebido por Versatilidade/);
@@ -253,6 +254,18 @@ assert.match(versatilityE2E, /acquiredState\?\.san <= sanBeforeVersatility/);
 assert.match(versatilityE2E, /regularPowerRecords\?\.length, 0/);
 assert.match(favoriteWeaponMutationTests, /A Favorita selected through the main Aniquilador trail is equally protected/);
 assert.match(versatilityE2E, /Versatilidade já escolhida e registrada na ficha/);
+const favoriteTrailE2E = e2e.slice(
+  e2e.indexOf('await gate("Combatente trail ability registration is gated and persists after reload"'),
+  e2e.indexOf('await gate("Combatente powers consume only earned milestones and persist after reload"'),
+);
+assert.match(favoriteTrailE2E, /getByRole\("button", \{ name: "Fuzil", exact: true \}\)\.click\(\)/);
+assert.match(favoriteTrailE2E, /Arma favorita do Aniquilador/);
+assert.match(favoriteTrailE2E, /Fuzil · categoria II/);
+assert.match(favoriteTrailE2E, /favoriteWeaponId/);
+assert.match(favoriteTrailE2E, /data-effective-category="1"/);
+assert.match(favoriteTrailE2E, /CATEGORIA II → I · ARMA FAVORITA/);
+assert.match(favoriteTrailE2E, /getByRole\("button", \{ name: "Soltar", exact: true \}\)\.isDisabled\(\)/);
+assert.match(favoriteTrailE2E, /A Favorita weapon cannot be removed while the benefit is active/);
 assert.match(e2e, /base resistance remains 10; the matching affinity raises the effective value to 20/);
 console.log("NEX 50 Affinity, Combatente Versatility and source-aware Transcender store/UI/E2E contracts passed.");
 
