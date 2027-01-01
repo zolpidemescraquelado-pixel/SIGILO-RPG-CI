@@ -286,3 +286,4 @@ jobs:
 # Revalidate after closing the Combatente Treinamento em Perícia inventory record object.
 # Revalidate after fixing Learn Ritual legacy count and ritual-circle UI test assertions (private source head f33725fd).
 # Revalidate E2E after adding the Aniquilador favorite weapon from the Combat arsenal tab (private source head b9e87187).
+# Revalidate E2E: inspect persisted A Favorita weapon after switching back to Combate (private source head 30661b3e).
