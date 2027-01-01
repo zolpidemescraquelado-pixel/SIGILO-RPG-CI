@@ -287,4 +287,4 @@ jobs:
 # Revalidate after fixing Learn Ritual legacy count and ritual-circle UI test assertions (private source head f33725fd).
 # Revalidate E2E after adding the Aniquilador favorite weapon from the Combat arsenal tab (private source head b9e87187).
 # Revalidate E2E: inspect persisted A Favorita weapon after switching back to Combate (private source head 30661b3e).
-# Canonical private source revision validated by this run: dd40c44bc09b21ca717376fe5eff91956dd44b92
+# Canonical private source revision validated by this run: 1c75684666a28cb0582b2a224f348eab281da7f8
