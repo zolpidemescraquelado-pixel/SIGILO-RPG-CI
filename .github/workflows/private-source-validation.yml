@@ -306,3 +306,5 @@ jobs:
 # Revalidate Sensitivo opposed rolls after rejecting negative extra-die inputs (private source head 40a563a3dbbc92d699bdde67f341f5908c040bc1).
 
 # Validate Percepção Paranormal clue-search rerolls (one d20, two with matching Affinity), mandatory second result, persistent roll metadata, and browser E2E without Causalidade Fortuita (private source head fd5c2090cd51b9ac0fa41bdb1e43e32131b8637b).
+
+# Revalidate Percepção Paranormal after correcting the exhausted one-reroll test fixture (private source head 61c0cc3aff4ab377d74ab143e8706aad9281c723).
