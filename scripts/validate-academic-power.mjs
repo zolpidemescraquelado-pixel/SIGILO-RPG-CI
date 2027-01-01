@@ -163,7 +163,7 @@ assert.match(e2e, /await page\.waitForFunction\(\(\) => \[\.\.\.document\.queryS
 assert.ok(e2e.includes(String.raw`const freeTarget = Number(statusText.match(/\/(\d+)/)?.[1] ?? 0);`), "Cultista E2E must parse the free-skill target with a valid regular expression");
 console.log("Cultista Arrependido catalog/creation/sanity contract: 12 assertions passed.");
 
-const [affinityRule, affinityStore, storeMutations, affinityStoreTests, versatilityRule, combatentePowers, combatentePowerTests, combatenteTrailTests] = await Promise.all([
+const [affinityRule, affinityStore, storeMutations, affinityStoreTests, versatilityRule, combatentePowers, combatentePowerTests, combatenteTrailTests, combatenteTrails] = await Promise.all([
   read("src/lib/ordem/paranormal-powers.mjs"),
   read("src/lib/ordem/store-paranormal-affinity.ts"),
   read("src/lib/ordem/store-agent-mutations.ts"),
@@ -172,6 +172,7 @@ const [affinityRule, affinityStore, storeMutations, affinityStoreTests, versatil
   read("src/lib/ordem/combatente-powers.mjs"),
   read("scripts/combatente-powers.test.mjs"),
   read("scripts/combatente-trails.test.mjs"),
+  read("src/lib/ordem/combatente-trails.mjs"),
 ]);
 assert.match(types, /pendingAffinity\?: AffinityElementId/);
 assert.match(affinityRule, /PARANORMAL_AFFINITY_ELEMENTS/);
@@ -218,6 +219,14 @@ assert.match(affinityStoreTests, /Versatility Transcender uses the shared resolv
 assert.match(affinityStoreTests, /regular power slot/);
 assert.match(combatentePowerTests, /Versatilidade NEX 50 exposes Combatente powers independently/);
 assert.match(combatenteTrailTests, /Versatilidade offers only the first power of a different Combatente trail/);
+assert.match(combatenteTrailTests, /A Favorita reduces exactly one weapon category without going below zero/);
+assert.match(combatenteTrailTests, /A Favorita requires a registered favorite weapon/);
+assert.match(affinityStoreTests, /Versatility A Favorita requires a real weapon/);
+assert.match(combatenteTrails, /effectiveWeaponCategory/);
+assert.match(combatenteTrails, /favoriteWeaponId/);
+assert.match(sheet, /effectiveWeaponCategory\(w\.category, favorite\)/);
+assert.match(sheet, /Arma favorita da Versatilidade/);
+assert.match(sheet, /Arma favorita do Aniquilador/);
 const versatilityE2E = e2e.slice(
   e2e.indexOf('await gate("Cultist Resistir a Elemento keeps resistance 10 while NEX 50 affinity remains pending"'),
   e2e.indexOf('await gate("Artist Magnum Opus'),
