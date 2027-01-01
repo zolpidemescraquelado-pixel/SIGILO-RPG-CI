@@ -318,3 +318,5 @@ jobs:
 # Revalidate Percepção Paranormal after closing the mobile dice panel before interactive rerolls (private source head ed2ae9bd).
 
 # Revalidate Percepção Paranormal with per-action deterministic reroll randomization (private source head 45d922b4).
+
+# Validate Golpe de Sorte threat-range and affinity multiplier, live sheet display and Mesa damage persistence (private source head 93dd9741698d6477c7bdc1b2afcb00361d7551d5).
