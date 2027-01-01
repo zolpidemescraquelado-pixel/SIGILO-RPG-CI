@@ -163,11 +163,15 @@ assert.match(e2e, /await page\.waitForFunction\(\(\) => \[\.\.\.document\.queryS
 assert.ok(e2e.includes(String.raw`const freeTarget = Number(statusText.match(/\/(\d+)/)?.[1] ?? 0);`), "Cultista E2E must parse the free-skill target with a valid regular expression");
 console.log("Cultista Arrependido catalog/creation/sanity contract: 12 assertions passed.");
 
-const [affinityRule, affinityStore, storeMutations, affinityStoreTests] = await Promise.all([
+const [affinityRule, affinityStore, storeMutations, affinityStoreTests, versatilityRule, combatentePowers, combatentePowerTests, combatenteTrailTests] = await Promise.all([
   read("src/lib/ordem/paranormal-powers.mjs"),
   read("src/lib/ordem/store-paranormal-affinity.ts"),
   read("src/lib/ordem/store-agent-mutations.ts"),
   read("scripts/paranormal-affinity-store.test.ts"),
+  read("src/lib/ordem/combatente-versatility.mjs"),
+  read("src/lib/ordem/combatente-powers.mjs"),
+  read("scripts/combatente-powers.test.mjs"),
+  read("scripts/combatente-trails.test.mjs"),
 ]);
 assert.match(types, /pendingAffinity\?: AffinityElementId/);
 assert.match(affinityRule, /PARANORMAL_AFFINITY_ELEMENTS/);
@@ -199,9 +203,35 @@ assert.match(sheet, /const acquireCombatenteTranscender = useSigilo/);
 assert.match(sheet, /Poder paranormal de Transcender/);
 assert.match(sheet, /Confirmar Transcendência/);
 assert.match(affinityStoreTests, /Transcender atomically records the Combatente slot/);
-assert.match(e2e, /the first subsequent Transcendence must awaken the pending affinity/);
+assert.match(affinityStore, /chooseCombatenteVersatility/);
+assert.match(contract, /chooseCombatenteVersatility: \(agentId: string, choice: CombatenteVersatilityChoice\)/);
+assert.match(versatilityRule, /agent\.nex < 50/);
+assert.match(versatilityRule, /COMBATENTE_TRAILS\.filter\(\(trail\) => trail\.id !== agent\.trilhaId\)/);
+assert.match(versatilityRule, /first\.id/);
+assert.match(combatentePowers, /requireSlot = true/);
+assert.match(combatentePowers, /combatente-versatility:power:/);
+assert.match(storeMutations, /combatente-versatility:/);
+assert.match(sheet, /Versatilidade do Combatente/);
+assert.match(sheet, /Confirmar Versatilidade/);
+assert.match(sheet, /paranormalPowerId: selectedVersatilityPower\?\.power\.id === "transcender" \? versatilityParanormalPowerId/);
+assert.match(affinityStoreTests, /Versatility Transcender uses the shared resolver/);
+assert.match(affinityStoreTests, /regular power slot/);
+assert.match(combatentePowerTests, /Versatilidade NEX 50 exposes Combatente powers independently/);
+assert.match(combatenteTrailTests, /Versatilidade offers only the first power of a different Combatente trail/);
+const versatilityE2E = e2e.slice(
+  e2e.indexOf('await gate("Cultist Resistir a Elemento keeps resistance 10 while NEX 50 affinity remains pending"'),
+  e2e.indexOf('await gate("Artist Magnum Opus'),
+);
+assert.match(versatilityE2E, /getByLabel\("Trilha", \{ exact: true \}\)\.selectOption\("aniquilador"\)/);
+assert.match(versatilityE2E, /Tipo de escolha da Versatilidade/);
+assert.match(versatilityE2E, /Poder de Combatente da Versatilidade/);
+assert.match(versatilityE2E, /Poder paranormal recebido por Versatilidade/);
+assert.match(versatilityE2E, /combatente-versatility:power:transcender/);
+assert.match(versatilityE2E, /combatente-versatilidade/);
+assert.match(versatilityE2E, /regularPowerRecords\?\.length, 0/);
+assert.match(versatilityE2E, /Versatilidade já escolhida e registrada na ficha/);
 assert.match(e2e, /base resistance remains 10; the matching affinity raises the effective value to 20/);
-console.log("Pending affinity choice, transactional Transcender acquisition, store guard and v15 persistence contract: 27 assertions passed.");
+console.log("NEX 50 Affinity, Combatente Versatility and source-aware Transcender store/UI/E2E contracts passed.");
 
 
 assert.match(ritualData, /name: "Cicatrização", element: "morte"/);
