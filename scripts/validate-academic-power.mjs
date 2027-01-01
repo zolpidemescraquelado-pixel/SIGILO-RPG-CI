@@ -60,7 +60,10 @@ assert.ok(criminalUnit?.includes('status: "VALIDADO"'), "Criminoso must be VALID
 assert.ok(criminalUnit?.includes("ordem-store-interlude.test.ts") && criminalUnit.includes("ordem-persist-integration.test.mjs") && criminalUnit.includes("52575773927"), "Criminoso must retain implementation, test and CI evidence references");
 assert.ok(coverage.includes("actions/runs/52565921955"), "coverage must retain the successful E2E run as evidence");
 assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 35)"));
-assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 35)"), "coverage test must use the 100-unit inventory percentage");
+assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 34.65)"), "coverage test must use the expanded 101-unit inventory percentage");
+assert.ok(coverageTest.includes("Inventário expandiu para 101 unidades atômicas"), "coverage warning must expose the expanded atomic inventory");
+assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsTotal, 101"), "progress test must enforce the full 101-unit denominator");
+assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.currentPercent, 34.65"), "progress test must enforce the canonical 34.65% snapshot");
 assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 14`));
 assert.ok(coverageTest.includes("originPowers.every(unit => unit.implementationRefs.length > 0)"));
 assert.ok(coverageTest.includes("originPowers.every(unit => unit.testRefs.length > 0)"));
