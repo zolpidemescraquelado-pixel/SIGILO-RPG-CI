@@ -249,6 +249,7 @@ assert.match(versatilityE2E, /combatente-versatilidade/);
 assert.match(versatilityE2E, /sanBeforeVersatility/);
 assert.match(versatilityE2E, /acquiredState\?\.san <= sanBeforeVersatility/);
 assert.match(versatilityE2E, /regularPowerRecords\?\.length, 0/);
+assert.match(versatilityE2E, /the recorded Versatility weapon choice persists after reload|A Favorita/);
 assert.match(versatilityE2E, /Versatilidade já escolhida e registrada na ficha/);
 assert.match(e2e, /base resistance remains 10; the matching affinity raises the effective value to 20/);
 console.log("NEX 50 Affinity, Combatente Versatility and source-aware Transcender store/UI/E2E contracts passed.");
