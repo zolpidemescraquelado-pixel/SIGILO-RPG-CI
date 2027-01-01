@@ -296,3 +296,5 @@ jobs:
 # Revalidate after raising the Precognição patch fixture above the derived Machucado threshold (private source head 6c72ed7ab9bbd66b5006217939266a08d287906b).
 
 # Revalidate Precognição ficha E2E after moving the seeded-agent fixture behind Gabriel creation (private source head c5acce729932f03a025506884ccc4e603f85f7e7).
+
+# Revalidate Precognição E2E with the complete Ability record shape (private source head 1162339a11e32c7617adb459d6c88393617d3a7a).
