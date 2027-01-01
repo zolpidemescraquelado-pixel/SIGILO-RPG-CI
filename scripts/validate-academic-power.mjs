@@ -230,6 +230,8 @@ assert.match(combatenteTrails, /favoriteWeaponId/);
 assert.match(combatenteTrails, /selectedFavorite/);
 assert.match(sheet, /effectiveWeaponCategory\(w\.category, favorite\)/);
 assert.match(sheet, /data-effective-category=\{effectiveCategory\}/);
+assert.match(sheet, /cat\. \{roman\(effectiveCategory\)\}/);
+assert.match(sheet, /disabled=\{favorite\}/);
 assert.match(sheet, /Arma favorita da Versatilidade/);
 assert.match(sheet, /Arma favorita do Aniquilador/);
 assert.match(versatilityRule, /favoriteWeaponId/);
