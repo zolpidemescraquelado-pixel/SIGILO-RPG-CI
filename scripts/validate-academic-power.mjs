@@ -196,8 +196,15 @@ assert.match(ritualData, /name: "Cinerária", element: "medo"/);
 assert.match(ritualFactory, /name: "Cicatrização",[^]*?element: "morte",[^]*?3d8\+3 PV/, "Heitor seed must use official Morte Cicatrização data");
 assert.match(ritualFactory, /name: "Embaralhar",[^]*?element: "energia",[^]*?três cópias ilusórias[^]*?\+6 na Defesa/, "Heitor seed must use official Energia Embaralhar data");
 assert.match(ritualSheet, /range: "Consultar livro", duration: "Consultar livro"/);
-assert.ok(ritualTest.includes("official ${element} ritual list must match Livro v1.3 p. 122"), "ritual test must assert the official per-element list");
-assert.match(ritualTest, /entries\.length, 29/);
+assert.ok(ritualTest.includes("official ${element} first-circle ritual list must match Livro v1.3 p. 122"), "ritual test must assert the official first-circle per-element list");
+assert.match(ritualTest, /firstCircle\.length, 29/);
+assert.match(ritualTest, /secondCircle\.length, 22/);
+assert.match(ritualTest, /thirdCircle\.length, 17/);
+assert.match(ritualTest, /secondCircle\.every\(entry => entry\.cost === 3\)/);
+assert.match(ritualTest, /thirdCircle\.every\(entry => entry\.cost === 6\)/);
+assert.match(ritualData, /name: "Aprimorar Mente", element: "conhecimento", circle: 2, cost: 3/);
+assert.match(ritualData, /name: "Alterar Memória", element: "conhecimento", circle: 3, cost: 6/);
+assert.match(ritualData, /name: "Dissipar Ritual", element: "medo", circle: 3, cost: 6/);
 
 assert.match(ritualData, /name: "Arma Atroz", element: "sangue"[^]*?\+2 em testes de ataque[^]*?multiplicador de crítico/);
 assert.match(ritualData, /name: "Armadura de Sangue", element: "sangue"[^]*?\+5 na Defesa[^]*?resistência 10/);
@@ -207,7 +214,7 @@ assert.match(ritualData, /name: "Fortalecimento Sensorial", element: "sangue"[^]
 assert.match(ritualData, /name: "Ódio Incontrolável", element: "sangue"[^]*?resistência 5[^]*?ataque corpo a corpo adicional[^]*?metade do dano/);
 assert.equal((ritualData.match(/Consulte a descrição oficial/g) || []).length, 0, "all first-circle rituals must have official descriptions");
 assert.match(ritualTest, /entries\.length, 29/);
-assert.match(ritualTest, /entries\.filter\(entry => entry\.text\.includes\("Consulte a descrição oficial"\)\)\.length, 0/);
+assert.match(ritualTest, /firstCircle\.filter\(entry => entry\.text\.includes\("Consulte a descrição oficial"\)\)\.length, 0/);
 
 assert.match(ritualData, /name: "Cinerária", element: "medo"[^]*?nuvem de 6 m de raio[^]*?DT aumentada em \+5[^]*?custam –2 PE[^]*?dano maximizado/);
 console.log("Cinerária first-circle ritual source contract: 1 assertion passed.");
