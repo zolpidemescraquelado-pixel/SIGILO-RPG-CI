@@ -163,7 +163,7 @@ assert.match(e2e, /await page\.waitForFunction\(\(\) => \[\.\.\.document\.queryS
 assert.ok(e2e.includes(String.raw`const freeTarget = Number(statusText.match(/\/(\d+)/)?.[1] ?? 0);`), "Cultista E2E must parse the free-skill target with a valid regular expression");
 console.log("Cultista Arrependido catalog/creation/sanity contract: 12 assertions passed.");
 
-const [affinityRule, affinityStore, storeMutations, affinityStoreTests, versatilityRule, combatentePowers, combatentePowerTests, combatenteTrailTests, combatenteTrails] = await Promise.all([
+const [affinityRule, affinityStore, storeMutations, affinityStoreTests, versatilityRule, combatentePowers, combatentePowerTests, combatenteTrailTests, combatenteTrails, favoriteWeaponMutationTests] = await Promise.all([
   read("src/lib/ordem/paranormal-powers.mjs"),
   read("src/lib/ordem/store-paranormal-affinity.ts"),
   read("src/lib/ordem/store-agent-mutations.ts"),
@@ -173,6 +173,7 @@ const [affinityRule, affinityStore, storeMutations, affinityStoreTests, versatil
   read("scripts/combatente-powers.test.mjs"),
   read("scripts/combatente-trails.test.mjs"),
   read("src/lib/ordem/combatente-trails.mjs"),
+  read("scripts/ordem-store-agent-mutations.test.ts"),
 ]);
 assert.match(types, /pendingAffinity\?: AffinityElementId/);
 assert.match(affinityRule, /PARANORMAL_AFFINITY_ELEMENTS/);
@@ -224,9 +225,15 @@ assert.match(combatenteTrailTests, /A Favorita requires a registered favorite we
 assert.match(affinityStoreTests, /Versatility A Favorita requires a real weapon/);
 assert.match(combatenteTrails, /effectiveWeaponCategory/);
 assert.match(combatenteTrails, /favoriteWeaponId/);
+assert.match(combatenteTrails, /selectedFavorite/);
 assert.match(sheet, /effectiveWeaponCategory\(w\.category, favorite\)/);
+assert.match(sheet, /data-effective-category=\{effectiveCategory\}/);
 assert.match(sheet, /Arma favorita da Versatilidade/);
 assert.match(sheet, /Arma favorita do Aniquilador/);
+assert.match(versatilityRule, /favoriteWeaponId/);
+assert.match(affinityStore, /favoriteWeaponId: choice\.favoriteWeaponId/);
+assert.match(storeMutations, /preserveVersatilityFavoriteWeapon/);
+assert.match(favoriteWeaponMutationTests, /a recorded Versatility A Favorita weapon cannot be changed through a generic patch/);
 const versatilityE2E = e2e.slice(
   e2e.indexOf('await gate("Cultist Resistir a Elemento keeps resistance 10 while NEX 50 affinity remains pending"'),
   e2e.indexOf('await gate("Artist Magnum Opus'),
