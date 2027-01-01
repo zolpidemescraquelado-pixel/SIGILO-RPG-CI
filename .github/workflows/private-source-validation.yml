@@ -328,3 +328,5 @@ jobs:
 # Revalidate Arma de Sangue E2E with complete paranormal Ability fixture fields (private source head 43d5b4a3c379bb76d783a3ce804cbeb1476ebf9b).
 
 # Revalidate Arma de Sangue E2E using the actual weapon-name input value instead of card text (private source head 671752500081e533a89638405aabf163b43b2754).
+
+# Revalidate Arma de Sangue E2E after explicitly closing the mobile dice panel before the once-per-turn extra attack (private source head 2216d07443201128ce4f9767daf09a8ec08d925c).
