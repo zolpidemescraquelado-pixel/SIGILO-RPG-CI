@@ -316,3 +316,5 @@ jobs:
 # Revalidate Percepção Paranormal after correcting its E2E fixture to set Presença to zero (private source head 246e8d9e).
 
 # Revalidate Percepção Paranormal after closing the mobile dice panel before interactive rerolls (private source head ed2ae9bd).
+
+# Revalidate Percepção Paranormal with per-action deterministic reroll randomization (private source head 45d922b4).
