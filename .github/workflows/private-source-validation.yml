@@ -312,3 +312,5 @@ jobs:
 # Revalidate Percepção Paranormal browser E2E with the correct Intelecto=0 fixture (private source head 20815521a4dfee7bea68abf2f670a4fb34b2aebe).
 
 # Revalidate the Percepção Paranormal UI selector after correcting the duplicated regex escape (private source head d4f89ff2).
+
+# Revalidate Percepção Paranormal after correcting its E2E fixture to set Presença to zero (private source head 246e8d9e).
