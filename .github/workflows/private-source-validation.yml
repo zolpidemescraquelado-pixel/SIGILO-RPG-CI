@@ -294,3 +294,5 @@ jobs:
 # Validate Precognição Affinity immunity to Desprevenido only, including persistence and real ficha E2E (private source head 82de0d115616769a31a50d443bed0e8698465d4a).
 
 # Revalidate after raising the Precognição patch fixture above the derived Machucado threshold (private source head 6c72ed7ab9bbd66b5006217939266a08d287906b).
+
+# Revalidate Precognição ficha E2E after moving the seeded-agent fixture behind Gabriel creation (private source head c5acce729932f03a025506884ccc4e603f85f7e7).
