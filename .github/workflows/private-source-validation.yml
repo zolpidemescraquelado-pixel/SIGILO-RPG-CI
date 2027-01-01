@@ -324,3 +324,5 @@ jobs:
 # Validate Anatomia Insana critical-damage prevention, Blood Affinity immunity and live Mesa d4/persistence E2E (private source head 6b342d9e5ba3b5ceaf0052a2a457a56341037499).
 
 # Validate Arma de Sangue: 1d6 scene-bound manifestation, Blood Affinity permanent 1d10, once-per-turn extra Agredir, NEX 5 PE limit, reload and scene lifecycle (private source head e381f9aca89d534d7af22a27d5825f903bbabf7c).
+
+# Revalidate Arma de Sangue E2E with complete paranormal Ability fixture fields (private source head 43d5b4a3c379bb76d783a3ce804cbeb1476ebf9b).
