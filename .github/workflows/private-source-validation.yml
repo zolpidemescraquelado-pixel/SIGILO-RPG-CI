@@ -308,3 +308,5 @@ jobs:
 # Validate Percepção Paranormal clue-search rerolls (one d20, two with matching Affinity), mandatory second result, persistent roll metadata, and browser E2E without Causalidade Fortuita (private source head fd5c2090cd51b9ac0fa41bdb1e43e32131b8637b).
 
 # Revalidate Percepção Paranormal after correcting the exhausted one-reroll test fixture (private source head 61c0cc3aff4ab377d74ab143e8706aad9281c723).
+
+# Revalidate Percepção Paranormal browser E2E with the correct Intelecto=0 fixture (private source head 20815521a4dfee7bea68abf2f670a4fb34b2aebe).
