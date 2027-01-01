@@ -320,3 +320,5 @@ jobs:
 # Revalidate Percepção Paranormal with per-action deterministic reroll randomization (private source head 45d922b4).
 
 # Validate Golpe de Sorte threat-range and affinity multiplier, live sheet display and Mesa damage persistence (private source head 93dd9741698d6477c7bdc1b2afcb00361d7551d5).
+
+# Validate Anatomia Insana critical-damage prevention, Blood Affinity immunity and live Mesa d4/persistence E2E (private source head 6b342d9e5ba3b5ceaf0052a2a457a56341037499).
