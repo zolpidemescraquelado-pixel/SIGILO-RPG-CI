@@ -285,4 +285,5 @@ jobs:
 # Revalidate visible Table 1.2 capture after scrollIntoViewIfNeeded (private source a8f987c9371255c13e1cb8a8f8d87a726dbfb5f8).
 # Revalidate canonical page 23 units after promotion to VALIDADO with CI #307 and artifact 18488264218; progress 43/101 (private source head 169d36fc7f684d946e3ffadc850af693a60fa430).
 # Retry page 22 class profile coverage after making factory runtime imports resolvable in Node tests (private source head c6957a116da4cc87c56fe01940a0539c941c910a).
+# Revalidate page 22 class-profile screenshot after scrolling the nested wizard viewport into the actual class cards (private source head 3e35c360b3ffbed9f37bbf60a0a72597cfcac5af).
 # SIGILO_SOURCE_REVISION: c6957a116da4cc87c56fe01940a0539c941c910a
