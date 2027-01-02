@@ -1,4 +1,4 @@
-# Validate latest private source 5460f0c: corrected legacy ability fields, Ficha credit display, and fresh Faca manual damage E2E.
+# Validate latest private source 06f76a4: E2E flow fixes plus Mercenário Posição de Combate integration.
 # Validate Mão Pesada and Magnata full Ficha integration after private source head ea30bff.
 # Revalidate after scoping the affinity store action and feedback state to Ficha; contract checks added to prevent regression (private source head 9276948).
 # Revalidate after fixing the two literal newline escapes blocking Vite build (private source head ba68ec0); require full E2E.
@@ -261,6 +261,7 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/30-investigador-faro-para-pistas.png
             ${{ runner.temp }}/sigilo-demo-visual-review/31-lutador-mao-pesada.png
             ${{ runner.temp }}/sigilo-demo-visual-review/32-magnata-patrocinador-da-ordem.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/33-mercenario-posicao-de-combate.png
           if-no-files-found: ignore
           retention-days: 30
 
