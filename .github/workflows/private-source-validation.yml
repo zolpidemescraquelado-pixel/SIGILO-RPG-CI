@@ -1,4 +1,4 @@
-# Revalidate Lutador Mão Pesada manual Ficha damage roll and Quebrar after fixture correction (private source 31dfa2ef).
+# Validate Mão Pesada and Magnata full Ficha integration after private source head ea30bff.
 # Revalidate after scoping the affinity store action and feedback state to Ficha; contract checks added to prevent regression (private source head 9276948).
 # Revalidate after fixing the two literal newline escapes blocking Vite build (private source head ba68ec0); require full E2E.
 # Revalidate after decoupling legacy affinity rejection test from rejection-reason ordering (private source head 614a3f0).
@@ -259,6 +259,7 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/29-poderes-combatente-progressao.png
             ${{ runner.temp }}/sigilo-demo-visual-review/30-investigador-faro-para-pistas.png
             ${{ runner.temp }}/sigilo-demo-visual-review/31-lutador-mao-pesada.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/32-magnata-patrocinador-da-ordem.png
           if-no-files-found: ignore
           retention-days: 30
 
