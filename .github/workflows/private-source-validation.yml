@@ -263,6 +263,7 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/32-magnata-patrocinador-da-ordem.png
             ${{ runner.temp }}/sigilo-demo-visual-review/33-mercenario-posicao-de-combate.png
             ${{ runner.temp }}/sigilo-demo-visual-review/34-militar-para-bellum.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/35-operario-ferramenta-de-trabalho.png
           if-no-files-found: ignore
           retention-days: 30
 
