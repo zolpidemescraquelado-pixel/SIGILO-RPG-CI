@@ -1,3 +1,4 @@
+# Validate latest private source 5460f0c: corrected legacy ability fields, Ficha credit display, and fresh Faca manual damage E2E.
 # Validate Mão Pesada and Magnata full Ficha integration after private source head ea30bff.
 # Revalidate after scoping the affinity store action and feedback state to Ficha; contract checks added to prevent regression (private source head 9276948).
 # Revalidate after fixing the two literal newline escapes blocking Vite build (private source head ba68ec0); require full E2E.
