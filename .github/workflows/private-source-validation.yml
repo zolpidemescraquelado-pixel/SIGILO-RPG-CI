@@ -332,3 +332,5 @@ jobs:
 # Revalidate Arma de Sangue E2E after explicitly closing the mobile dice panel before the once-per-turn extra attack (private source head 2216d07443201128ce4f9767daf09a8ec08d925c).
 
 # Validate Livro v1.3 Occultista rituals: 17 fourth-circle catalog entries and five trail-exclusive Fear rituals; initial three ritual wizard creation; NEX 25/55/85 circle access and NEX ritual slots; Graduado Saber Ampliado and Grimoire (INT snapshot, full-action reading, two-action interlude replication); Lâmina Maldita; +5 Rituais Eficientes DT; store, persistence and real Ficha E2E (private source head 282a97f21aa789719b1c073a91422f0628b6ed7c).
+
+# Revalidate Livro v1.3 Occultista ritual integration after fixing fourth-circle inventory parser to accept the 10 PE cost (private source head 1955a0061a825e995ca5b6f79449acb747955bd0).
