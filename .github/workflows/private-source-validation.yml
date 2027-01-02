@@ -257,6 +257,7 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/28-ataque-especial-combatente.png
             ${{ runner.temp }}/sigilo-demo-visual-review/29-poderes-combatente-progressao.png
             ${{ runner.temp }}/sigilo-demo-visual-review/30-investigador-faro-para-pistas.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/31-lutador-mao-pesada.png
           if-no-files-found: ignore
           retention-days: 30
 
