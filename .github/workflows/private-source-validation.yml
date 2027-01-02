@@ -1,4 +1,4 @@
-# Validate private source 7ac2419: corrected ledger contract plus Mercenário scene-first-turn action.
+# Validate private source b6cc732: corrected Operário source-contract matcher; keep origin E2E and screenshots.
 # Validate Mão Pesada and Magnata full Ficha integration after private source head ea30bff.
 # Revalidate after scoping the affinity store action and feedback state to Ficha; contract checks added to prevent regression (private source head 9276948).
 # Revalidate after fixing the two literal newline escapes blocking Vite build (private source head ba68ec0); require full E2E.
