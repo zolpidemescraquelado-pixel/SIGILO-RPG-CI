@@ -266,6 +266,8 @@ jobs:
             ${{ runner.temp }}/sigilo-demo-visual-review/33-mercenario-posicao-de-combate.png
             ${{ runner.temp }}/sigilo-demo-visual-review/34-militar-para-bellum.png
             ${{ runner.temp }}/sigilo-demo-visual-review/35-operario-ferramenta-de-trabalho.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/36-limite-pe-turno-tabela-1-2.png
+            ${{ runner.temp }}/sigilo-demo-visual-review/37-nex-100-desconjuracao-boundary.png
           if-no-files-found: ignore
           retention-days: 30
 
