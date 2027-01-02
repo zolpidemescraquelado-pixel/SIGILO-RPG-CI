@@ -276,3 +276,5 @@ jobs:
           echo "Expected private source commit: ${{ needs.validate-rules.outputs.source_sha }}"
           test "$(git rev-parse HEAD)" = "${{ needs.validate-rules.outputs.source_sha }}"
 
+
+# SIGILO_SOURCE_REVISION: 18e328da948d35671d0507ebba731ba4aebe23c1
