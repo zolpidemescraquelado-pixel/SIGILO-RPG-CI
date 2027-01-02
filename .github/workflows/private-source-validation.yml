@@ -334,3 +334,5 @@ jobs:
 # Validate Livro v1.3 Occultista rituals: 17 fourth-circle catalog entries and five trail-exclusive Fear rituals; initial three ritual wizard creation; NEX 25/55/85 circle access and NEX ritual slots; Graduado Saber Ampliado and Grimoire (INT snapshot, full-action reading, two-action interlude replication); Lâmina Maldita; +5 Rituais Eficientes DT; store, persistence and real Ficha E2E (private source head 282a97f21aa789719b1c073a91422f0628b6ed7c).
 
 # Revalidate current private Livro v1.3 branch after fixing ritual store ESM resolution and restoring valid JavaScript syntax in the rule-effects test (private source head ad49cbd8e806e78b4fd26662f061f37e437348c8).
+
+# Revalidate canonical private source after correcting the NEX 99 trail-slot selector, active Grimoire fixture and same-NEX Graduado DT assertion (private head 38a27c6b76ce00b0ac103b196e910881edba687d).
