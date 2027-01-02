@@ -338,3 +338,5 @@ jobs:
 # Revalidate canonical private source after correcting the NEX 99 trail-slot selector, active Grimoire fixture and same-NEX Graduado DT assertion (private head 38a27c6b76ce00b0ac103b196e910881edba687d).
 
 # Revalidate canonical private source after fixing discarded Graduado Grimoire slot snapshots in object and callback patch paths, with regression coverage (private head fa90868bc00a177893e02d7e8159330ef35dddc5).
+
+# Validate Livro v1.3 Investigador — Faro para Pistas: opt-in +5 for 1 PE, once per scene, stored event ledger, visible Ficha control, unit tests and E2E persistence/reload proof (private source head 156705b07765f830771dc76cf39ee3a475e84a3e).
