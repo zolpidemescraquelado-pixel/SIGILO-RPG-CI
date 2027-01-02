@@ -59,11 +59,11 @@ const criminalUnit = coverage.split("\\n").find(line => line.includes('id: "book
 assert.ok(criminalUnit?.includes('status: "VALIDADO"'), "Criminoso must be VALIDADO after successful store, persistence and E2E evidence");
 assert.ok(criminalUnit?.includes("ordem-store-interlude.test.ts") && criminalUnit.includes("ordem-persist-integration.test.mjs") && criminalUnit.includes("52575773927"), "Criminoso must retain implementation, test and CI evidence references");
 assert.ok(coverage.includes("actions/runs/52565921955"), "coverage must retain the successful E2E run as evidence");
-assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 41)"));
-assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 40.59)"), "coverage test must use the expanded 101-unit inventory percentage");
+assert.ok(coverageTest.includes("assert.equal(summary.validatedUnits, 43)"));
+assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 42.57)"), "coverage test must use the expanded 101-unit inventory percentage");
 assert.ok(coverageTest.includes("Inventário expandiu para 101 unidades atômicas"), "coverage warning must expose the expanded atomic inventory");
 assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsTotal, 101"), "progress test must enforce the full 101-unit denominator");
-assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.currentPercent, 40.59"), "progress test must enforce the canonical 40.59% snapshot");
+assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.currentPercent, 42.57"), "progress test must enforce the canonical 42.57% snapshot");
 assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 8`));
 assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "IMPLEMENTADO").length, 0`));
 assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "VALIDADO").length, 18`));
@@ -85,7 +85,14 @@ assert.ok(operarioUnit?.includes("operario-ferramenta-de-trabalho.mjs") && opera
 assert.ok(e2e.includes("Operário Ferramenta de Trabalho grants +1 attack, damage and threat margin only to the selected weapon"), "Operário must have a real Ficha E2E gate");
 assert.ok(e2e.includes("35-operario-ferramenta-de-trabalho.png"), "Operário E2E must capture its visual evidence");
 
-assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsValidated, 41"));
+assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsValidated, 43"));
+const peLimitUnit = coverage.split("\\n").find(line => line.includes('id: "book-v13:ch1:pe-limit-table-1-2"'));
+assert.ok(peLimitUnit?.includes('status: "VALIDADO"') && peLimitUnit.includes("53354061614") && peLimitUnit.includes("18488264218"), "Table 1.2 must be VALIDADO with the successful real-Ficha CI and visual artifact");
+assert.ok(coverageTest.includes('assert.equal(peLimitTable?.status, "VALIDADO")') && coverageTest.includes('36-limite-pe-turno-tabela-1-2.png'), "Table 1.2 coverage test must require the real-Ficha visual evidence");
+const nexBoundaryUnit = coverage.split("\\n").find(line => line.includes('id: "book-v13:ch1:nex-100-desconjuracao-boundary"'));
+assert.ok(nexBoundaryUnit?.includes('status: "VALIDADO"') && nexBoundaryUnit.includes("53354061614") && nexBoundaryUnit.includes("18488264218"), "NEX 100 boundary must be VALIDADO with the successful real-Ficha CI and visual artifact");
+assert.ok(coverageTest.includes('assert.equal(nex100Boundary?.status, "VALIDADO")') && coverageTest.includes('37-nex-100-desconjuracao-boundary.png'), "NEX 100 coverage test must require the reload screenshot evidence");
+console.log("Livro v1.3 page 23 PE-limit and NEX 100 integration contracts passed.");
 assert.ok(coverage.includes('id":"book-v13:ch1:combatente-power-treinamento-em-pericia"') && coverage.includes('status":"VALIDADO"'), "Combatente Treinamento em Perícia must be validated in the canonical inventory");
 assert.ok(e2e.includes("Confirmar Treinamento em Perícia") && e2e.includes("persistedTraining.luta, 2") && e2e.includes("persistedTraining.fortitude, 2"), "Combatente skill-training E2E must assert both promoted skills survive reload");
 console.log("Acadêmico and Combatente skill-training integration contracts passed.");
