@@ -277,4 +277,4 @@ jobs:
           test "$(git rev-parse HEAD)" = "${{ needs.validate-rules.outputs.source_sha }}"
 
 
-# SIGILO_SOURCE_REVISION: b540f1adbac21906e67ebd8b2f952f28fcd6b3df
+# SIGILO_SOURCE_REVISION: fb5889c83ae0ded28529865e1b9f9f66b80c10f4
