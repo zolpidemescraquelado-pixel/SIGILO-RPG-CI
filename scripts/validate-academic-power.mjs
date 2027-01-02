@@ -64,7 +64,9 @@ assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 35.64)")
 assert.ok(coverageTest.includes("Inventário expandiu para 101 unidades atômicas"), "coverage warning must expose the expanded atomic inventory");
 assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsTotal, 101"), "progress test must enforce the full 101-unit denominator");
 assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.currentPercent, 35.64"), "progress test must enforce the canonical 34.65% snapshot");
-assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 13`));
+assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 12`));
+assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "IMPLEMENTADO").length, 1`));
+assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "VALIDADO").length, 13`));
 assert.ok(coverageTest.includes("originPowers.every(unit => unit.implementationRefs.length > 0)"));
 assert.ok(coverageTest.includes("originPowers.every(unit => unit.testRefs.length > 0)"));
 assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsValidated, 36"));
