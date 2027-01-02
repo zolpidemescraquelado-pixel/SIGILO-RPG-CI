@@ -1,3 +1,4 @@
+# Revalidate Lutador Mão Pesada manual Ficha damage roll and Quebrar after fixture correction (private source 31dfa2ef).
 # Revalidate after scoping the affinity store action and feedback state to Ficha; contract checks added to prevent regression (private source head 9276948).
 # Revalidate after fixing the two literal newline escapes blocking Vite build (private source head ba68ec0); require full E2E.
 # Revalidate after decoupling legacy affinity rejection test from rejection-reason ordering (private source head 614a3f0).
