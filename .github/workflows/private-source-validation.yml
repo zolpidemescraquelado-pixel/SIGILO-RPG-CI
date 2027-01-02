@@ -1,3 +1,4 @@
+# Revalidate after fixing Magnata E2E evidence capture order (private source commit 9eb18a270352a60d0cc847495def7ba388ec1c95).
 # Revalidate after making the Magnata patent E2E assertion case-insensitive (private source commit ebe199e).
 # Validate private source b6cc732: corrected Operário source-contract matcher; keep origin E2E and screenshots.
 # Validate Mão Pesada and Magnata full Ficha integration after private source head ea30bff.
