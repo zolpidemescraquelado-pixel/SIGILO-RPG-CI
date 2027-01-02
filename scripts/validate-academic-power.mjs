@@ -64,8 +64,8 @@ assert.ok(coverageTest.includes("assert.equal(summary.validatedPercent, 35.64)")
 assert.ok(coverageTest.includes("Inventário expandiu para 101 unidades atômicas"), "coverage warning must expose the expanded atomic inventory");
 assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsTotal, 101"), "progress test must enforce the full 101-unit denominator");
 assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.currentPercent, 35.64"), "progress test must enforce the canonical 35.64% snapshot");
-assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 10`));
-assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "IMPLEMENTADO").length, 3`));
+assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "EM_ANDAMENTO").length, 9`));
+assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "IMPLEMENTADO").length, 4`));
 assert.ok(coverageTest.includes(`originPowers.filter(unit => unit.status === "VALIDADO").length, 13`));
 assert.ok(coverageTest.includes("originPowers.every(unit => unit.implementationRefs.length > 0)"));
 assert.ok(coverageTest.includes("originPowers.every(unit => unit.testRefs.length > 0)"));
@@ -74,6 +74,11 @@ assert.ok(mercenaryUnit?.includes('status: "IMPLEMENTADO"'), "Mercenário must r
 assert.ok(mercenaryUnit?.includes("mercenary-position-combat.mjs") && mercenaryUnit.includes("scripts/mercenary-position-combat.test.mjs"), "Mercenário must retain implementation and unit-test references");
 assert.ok(e2e.includes("Mercenário Posição de Combate grants and consumes one extra movement on the first scene turn"), "Mercenário must have a real Mesa E2E gate");
 assert.ok(e2e.includes("33-mercenario-posicao-de-combate.png"), "Mercenário E2E must capture its visual evidence");
+const militarUnit = coverage.includes('id: "book-v13:ch1:origin-power-militar"');
+assert.ok(militarUnit, "Militar Para Bellum must be present in the canonical coverage inventory");
+assert.ok(coverage.includes('status: "IMPLEMENTADO", implementationRefs: Object.freeze(["src/lib/ordem/militar-para-bellum.mjs"'), "Militar must remain IMPLEMENTADO until its E2E evidence passes");
+assert.ok(e2e.includes("Militar Para Bellum adds +2 only to firearm damage, not projectile damage"), "Militar must have a real Ficha E2E gate");
+assert.ok(e2e.includes("34-militar-para-bellum.png"), "Militar E2E must capture its visual evidence");
 
 assert.ok(progressTest.includes("BOOK_INTEGRATION_PROGRESS.atomicUnitsValidated, 36"));
 assert.ok(coverage.includes('id":"book-v13:ch1:combatente-power-treinamento-em-pericia"') && coverage.includes('status":"VALIDADO"'), "Combatente Treinamento em Perícia must be validated in the canonical inventory");
