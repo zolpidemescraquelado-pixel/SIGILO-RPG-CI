@@ -282,4 +282,5 @@ jobs:
 
 # Revalidate after isolating the Table 1.2 NEX fixture and explicitly seeding Combatente at NEX 5% (private source b385eb57397fd4879c42d9a3a4a0e5b24df99ccd).
 # Revalidate visible Table 1.2 capture after scrollIntoViewIfNeeded (private source a8f987c9371255c13e1cb8a8f8d87a726dbfb5f8).
-# SIGILO_SOURCE_REVISION: a8f987c9371255c13e1cb8a8f8d87a726dbfb5f8
+# Revalidate canonical page 23 units after promotion to VALIDADO with CI #307 and artifact 18488264218; progress 43/101 (private source head 169d36fc7f684d946e3ffadc850af693a60fa430).
+# SIGILO_SOURCE_REVISION: 169d36fc7f684d946e3ffadc850af693a60fa430
